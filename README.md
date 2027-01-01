@@ -1,57 +1,156 @@
-# SEOUL SIM
+<div align="center">
 
-**1만 명을 서울에 살게 하고 100년을 돌렸습니다.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.png">
+  <img alt="SEOUL SIM: 1만 명을 서울에 살게 하고 100년을 돌렸습니다. 2026년 10,000명에서 2126년 30,383명까지 해마다의 주민 수를 건물 높이로 그린 그림" src="docs/banner-light.png" width="100%">
+</picture>
 
-주민은 만나고, 결혼하고, 아이를 낳고, 나이를 먹습니다. 그 사이 어떤 기술이 몇 년에 나오는지는 돌려 봐야 압니다.
+<br/>
 
-![서울 25개 구의 불빛이 100년 동안 바뀌는 화면](docs/seoul-play.gif)
+[![Node.js 22+](https://img.shields.io/badge/Node.js-22+-5fa04e?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![설치할 패키지 0개](https://img.shields.io/badge/설치할_패키지-0개-1f2937?style=flat-square)](#바로-돌려-보기)
+[![API 키 필요 없음](https://img.shields.io/badge/API_키-필요_없음-1f2937?style=flat-square)](#바로-돌려-보기)
+[![MIT](https://img.shields.io/badge/license-MIT-d9a23b?style=flat-square)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/Farfold-ai/seoul-sim?style=flat-square&logo=github&color=d9a23b)](https://github.com/Farfold-ai/seoul-sim/stargazers)
 
-위 화면은 `starter/`를 재생한 것입니다. 점 하나가 주민 20명입니다.
+[![Instagram @farfold.lab](https://img.shields.io/badge/Instagram-@farfold.lab-e4405f?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/farfold.lab/)
 
-> **주민은 LLM이 아니라 정해 둔 규칙과 확률로 움직입니다.** 돌릴 때 AI를 부르지 않으므로 API 키도 사용료도 없습니다. 규칙과 수치는 만든 사람이 정한 가정이고, 실제 서울의 통계나 예측이 아닙니다.
+**[바로 돌려 보기](#바로-돌려-보기)** &nbsp;·&nbsp;
+**[100년 결과](#100년을-돌린-결과)** &nbsp;·&nbsp;
+**[내 서울 만들기](#내-서울-만들기)** &nbsp;·&nbsp;
+**[규칙 바꾸기](#규칙-바꾸기)** &nbsp;·&nbsp;
+**[막혔을 때](#막혔을-때)**
+
+</div>
+
+---
+
+## 이게 뭔가요
+
+가상 주민 1만 명이 서울에서 100년을 삽니다. 만나고, 결혼하고, 아이를 낳고, 나이를 먹습니다. 그 사이 어떤 기술이 몇 년에 나오는지는 돌려 봐야 압니다.
+
+<p align="center"><img alt="서울 25개 구의 불빛 점과 주민 수가 100년 동안 바뀌는 재생 화면" src="docs/seoul-play.gif" width="90%"></p>
+
+<p align="center"><sub><code>starter/</code>의 재생 화면입니다. 점 하나가 주민 20명이고, 작은 버전이라 주민 수는 위 그림과 다릅니다.</sub></p>
+
+| | |
+|---|---|
+| **주민** | 10,000명에서 시작. 나이 · 사는 구 · 직업 · 성격 5가지 · 감정을 가집니다 |
+| **시간** | 2026년부터 100년, 한 달씩 1,200번 계산 |
+| **기술** | 후보와 난이도만 정해 두고, 나오는 해는 결과로 나옵니다 |
+| **걸리는 시간** | 우리 PC에서 20~25초 |
+| **비용** | 0원. 돌릴 때 AI를 부르지 않습니다 |
+| **같은 시드** | 몇 번을 돌려도 같은 결과 |
+
+> [!IMPORTANT]
+> 주민은 **LLM이 아니라 정해 둔 규칙과 확률**로 움직입니다. 규칙과 수치는 만든 사람이 정한 가정이고, 실제 서울의 통계나 예측이 아닙니다.
 
 ## 바로 돌려 보기
 
-Node.js 22 이상만 있으면 됩니다. 설치할 패키지는 없습니다.
+[Node.js](https://nodejs.org/) 22 이상이 필요합니다.
 
 ```bash
-# 작은 버전: 기술 8개. starter/index.html을 더블클릭하면 바로 재생됩니다
-cd starter
-node sim.mjs              # 100년 다시 계산
-node sim.mjs --selftest   # 자동 검사
-
-# 릴스에 나온 버전: 기술 18개
-cd ../reel
+git clone https://github.com/Farfold-ai/seoul-sim
+cd seoul-sim/reel
 node run.mjs              # 100년 계산, 10년마다 표로 출력
-node run.mjs --check      # 저장해 둔 릴스 결과와 똑같은지 검사
 node run.mjs --seed 8     # 다른 서울
 ```
 
+> [!TIP]
+> **설치 없이 보기만 하려면** 위쪽 **Code → Download ZIP**으로 내려받아 압축을 풀고 `starter/index.html`을 더블클릭하세요. 100년이 브라우저에서 재생됩니다.
+
+## 100년을 돌린 결과
+
+`reel/`을 시드 7로 돌린 결과입니다. 주민은 10,000명에서 **30,383명**이 됐습니다.
+
+| 100년 동안 | |
+|---|---|
+| 태어남 | 7,488명 |
+| 이사 옴 | 36,282명 |
+| 세상을 떠남 | 23,387명 |
+| 결혼 | 5,870쌍 |
+
+<details>
+<summary><b>기술 18개가 나온 해 펼쳐 보기</b></summary>
+
+<br/>
+
+| 순서 | 기술 | 나온 때 |
+|---|---|---|
+| 1 | AI 주치의가 동네 의원에 들어왔다 | 2027년 3월 |
+| 2 | 자율주행 택시가 서울 전역을 달리기 시작했다 | 2031년 9월 |
+| 3 | 노화 속도를 늦추는 치료가 건강보험에 들어갔다 | 2036년 10월 |
+| 4 | 업무 자동화로 주 4일제가 시작됐다 | 2038년 12월 |
+| 5 | 한국형 저궤도 위성 인터넷이 개통됐다 | 2039년 12월 |
+| 6 | 첫 핵융합 발전소가 전기를 보내기 시작했다 | 2040년 11월 |
+| 7 | 하늘을 나는 자동차가 한강 위를 날기 시작했다 | 2047년 10월 |
+| 8 | 달 기지에 첫 서울 출신 주민이 도착했다 | 2057년 7월 |
+| 9 | 평균 수명 110세 시대가 열렸다 | 2062년 5월 |
+| 10 | 생각만으로 글을 쓰는 뇌-컴퓨터 연결이 상용화됐다 | 2068년 1월 |
+| 11 | 기후 조절 위성이 서울 하늘의 미세먼지를 걷어 냈다 | 2069년 9월 |
+| 12 | 우주 엘리베이터 착공 소식이 들려왔다 | 2072년 9월 |
+| 13 | 강남에 100층짜리 수직 농장이 문을 열었다 | 2080년 8월 |
+| 14 | 서울–부산 하이퍼루프가 16분 만에 달렸다 | 2085년 11월 |
+| 15 | 화성 정착촌으로 떠나는 첫 서울 이주민이 출발했다 | 2086년 12월 |
+| 16 | 서해 바다 위 떠 있는 도시에 첫 주민이 입주했다 | 2100년 8월 |
+| 17 | 궤도 호텔에서 첫 신혼여행 예약이 꽉 찼다 | 2104년 11월 |
+| 18 | 다른 별로 떠나는 첫 탐사선이 발사됐다 | 2119년 11월 |
+
+</details>
+
+시드 하나의 결과라서 시드를 바꾸면 연도와 주민 수가 달라집니다. 해마다의 숫자는 [reel/RESULTS.md](reel/RESULTS.md)에 있습니다. 아래 명령은 내 PC의 결과가 저장본과 똑같은지 검사합니다.
+
+```bash
+node run.mjs --check
+```
+
+## 내 서울 만들기
+
+빈 폴더에서 코딩 AI를 열고 지시문 4개를 **순서대로** 붙여 넣습니다.
+
+| 순서 | 지시문 | 생기는 것 |
+|---|---|---|
+| 1 | [주민 만들기](prompts/1-people.txt) | 성격과 감정이 다른 주민 1만 명 |
+| 2 | [100년 돌리기](prompts/2-hundred-years.txt) | 만남 · 결혼 · 출생 · 이사 규칙과 자동 검사 |
+| 3 | [기술 넣기](prompts/3-tech.txt) | 결과로 나오는 기술 8개 |
+| 4 | [지도에서 재생하기](prompts/4-map.txt) | 25개 구를 불빛으로 보는 화면 |
+
+이렇게 만들어진 결과물이 [`starter/`](starter)입니다. OpenAI Codex에서 차례대로 실행해 확인했습니다. AI가 코드를 매번 조금씩 다르게 쓰므로 주민 수와 연도는 달라집니다.
+
+## 규칙 바꾸기
+
+한 번에 하나만 바꾸고 앞 결과와 비교하면 무엇이 달라졌는지 보입니다.
+
+| 바꾸고 싶은 것 | 방법 |
+|---|---|
+| 처음 주민 수 | `node run.mjs --people 3000` |
+| 결혼 · 출생 · 이사 정도 | `reel/run.mjs`의 `MassWorld` 설정 |
+| 기술 종류와 난이도 | `reel/tech.mjs`의 `TECH` |
+| 작은 버전의 설정 | `starter/sim.mjs`의 `CONFIG`와 `TECH` |
+
+## 막혔을 때
+
+| 증상 | 할 일 |
+|---|---|
+| `node`를 찾을 수 없음 | Node.js를 설치하고 터미널을 새로 엽니다 |
+| `칸이 모자라 … 막혔습니다` 안내 | 주민을 담는 자리가 다 찼습니다. `--slots 32`처럼 늘려 다시 돌립니다 |
+| `starter` 화면에 주민이 없음 | `index.html`과 `result.js`가 같은 폴더에 있는지 보고, `node sim.mjs`를 실행합니다 |
+| `--check`가 실패함 | 규칙을 바꿨다면 정상입니다. 저장본은 처음 규칙의 결과입니다 |
+
 ## 폴더
 
-| 폴더 | 내용 |
-|---|---|
-| `starter/` | 지시문 4개를 차례로 실행해 나온 작은 버전. 계산(`sim.mjs`)과 재생 화면(`index.html`) |
-| `reel/` | 릴스의 결과를 낸 엔진. 2026년 10,000명이 2126년 30,383명이 됐습니다 |
-| `prompts/` | 코딩 AI에 붙여 넣는 지시문 4개. 빈 폴더에서 순서대로 쓰면 나만의 서울이 만들어집니다 |
+```text
+reel/      릴스의 결과를 낸 엔진 (기술 18개)
+starter/   지시문 4개로 만든 작은 버전 (기술 8개, 재생 화면)
+prompts/   코딩 AI에 붙여 넣는 지시문
+```
 
-지시문은 OpenAI Codex에서 차례대로 실행해 확인했습니다. AI가 코드를 매번 조금씩 다르게 쓰므로 주민 수와 연도는 달라집니다.
+---
 
-## 정한 것과 나온 것
+<div align="center">
 
-- **사람이 정한 것:** 만남 · 결혼 · 출생 · 사망 · 이사 규칙, 기술 후보와 난이도, 먼저 필요한 기술, 기술이 나온 뒤의 효과
-- **돌려서 나온 것:** 해마다의 주민 수, 기술이 나온 해와 순서
+직접 돌려 본 서울은 몇 명이 됐나요? 다음에 돌려 볼 것은 [@farfold.lab](https://www.instagram.com/farfold.lab/)에 올립니다.
 
-같은 시드와 같은 설정이면 결과가 항상 같습니다. 시드 하나의 결과이므로 다른 시드에서는 연도와 주민 수가 달라집니다. 전체 숫자는 [reel/RESULTS.md](reel/RESULTS.md)에 있습니다.
+<sub>MIT License · <a href="https://farfold.kr">farfold.kr</a></sub>
 
-## 바꿔 보기
-
-| 바꾸고 싶은 것 | 위치 |
-|---|---|
-| 기술 종류와 난이도 | `reel/tech.mjs`의 `TECH`, `starter/sim.mjs`의 `TECH` |
-| 결혼 · 출생 · 이사 정도 | `reel/run.mjs`의 `MassWorld` 설정, `starter/sim.mjs`의 `CONFIG` |
-| 처음 주민 수 | `node run.mjs --people 3000` |
-
-## 라이선스
-
-MIT
+</div>
