@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.png">
-  <img alt="SEOUL SIM: 1만 명을 서울에 살게 하고 100년을 돌렸습니다. 2026년 10,000명에서 2126년 30,383명까지 해마다의 주민 수를 건물 높이로 그린 그림" src="docs/banner-light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.jpg">
+  <img alt="SEOUL SIM: 1만 명을 서울에 살게 하고 100년을 돌렸습니다. 창마다 불이 켜진 서울 미니어처 그림" src="docs/banner-light.jpg" width="100%">
 </picture>
 
 <br/>
@@ -31,7 +31,7 @@
 
 <p align="center"><img alt="서울 25개 구의 불빛 점과 주민 수가 100년 동안 바뀌는 재생 화면" src="docs/seoul-play.gif" width="90%"></p>
 
-<p align="center"><sub><code>starter/</code>의 재생 화면입니다. 점 하나가 주민 20명이고, 작은 버전이라 주민 수는 위 그림과 다릅니다.</sub></p>
+<p align="center"><sub><code>starter/</code>의 재생 화면입니다. 점 하나가 주민 20명이고, 작은 버전이라 주민 수는 아래 결과와 다릅니다.</sub></p>
 
 | | |
 |---|---|
@@ -62,6 +62,11 @@ node run.mjs --seed 8     # 다른 서울
 ## 100년을 돌린 결과
 
 `reel/`을 시드 7로 돌린 결과입니다. 주민은 10,000명에서 **30,383명**이 됐습니다.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/residents-dark.png">
+  <img alt="2026년 10,000명에서 2126년 30,383명까지 해마다의 주민 수를 건물 높이로 그린 그림" src="docs/residents-light.png" width="100%">
+</picture>
 
 | 100년 동안 | |
 |---|---|
@@ -151,6 +156,6 @@ prompts/   코딩 AI에 붙여 넣는 지시문
 
 직접 돌려 본 서울은 몇 명이 됐나요? 다음에 돌려 볼 것은 [@farfold.lab](https://www.instagram.com/farfold.lab/)에 올립니다.
 
-<sub>MIT License · <a href="https://farfold.kr">farfold.kr</a></sub>
+<sub>맨 위 그림은 AI로 만들었습니다 · MIT License · <a href="https://farfold.kr">farfold.kr</a></sub>
 
 </div>
