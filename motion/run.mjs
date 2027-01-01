@@ -1,19 +1,18 @@
-import {move,record,history,layout} from './travel.mjs'
-import {TECH} from './tech.mjs'
+import {cfg,policySeed,initialResearch,outputDir} from './config/scenario.mjs'
+import {move,record,history,layout} from './agents/travel.mjs'
+import {TECH} from './research/tech.mjs'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
-import {MassWorld} from './mass.mjs'
+import {MassWorld} from './agents/mass.mjs'
 import {fileURLToPath} from 'node:url'
-const output=fileURLToPath(new URL('./output/',import.meta.url))
+const output=fileURLToPath(new URL('./'+outputDir+'/',import.meta.url))
 fs.mkdirSync(output,{recursive:true})
 process.chdir(output)
 const start=performance.now()
 const replay=process.argv.includes('--trace')
 const prior=replay?fs.readFileSync('journal.json','utf8'):null
-const cfg={population:10000,seed:7,slots:20,extraversion:.5,volatility:.5,marriage:.5,birth:.4,workload:.5,tech:1.6,migration:.5}
 const w=new MassWorld(cfg), C=w.C
 if(replay)w.tracked=new Set(JSON.parse(prior).filter(e=>e[1]==='date').map(([,,i,b])=>Math.min(i,b)*C+Math.max(i,b)))
-const policySeed=991
 let s=policySeed
 function draw(){s=(Math.imul(s,1664525)+1013904223)>>>0;return s/4294967296}
 const q=new Float32Array(C*24),a=w.action=new Uint8Array(C),before=new Float32Array(C),visits=new Uint16Array(C*3)
@@ -80,7 +79,7 @@ for(let m=0;m<1200;m++){
  }
 }
 const seconds=(performance.now()-loop)/1000
-assert.equal(TECH.filter(t=>t.fixed).length,18)
+assert.equal(TECH.filter(t=>t.fixed).length,initialResearch?18:0)
 assert.equal(new Set(TECH.map(t=>t.title)).size,TECH.length)
 for(const {m,t,ballots} of w.lab.rounds){
  assert(ballots.some(([i,title])=>i===t.author&&title===t.title))

@@ -2,10 +2,13 @@
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import {createHash} from 'node:crypto'
-const path=name=>new URL('./output/'+name,import.meta.url)
+import {outputDir,experimental,initialResearch,cfg as expectedCfg} from './config/scenario.mjs'
+const path=name=>new URL('./'+outputDir+'/'+name,import.meta.url)
 const json=name=>JSON.parse(fs.readFileSync(path(name+'.json')))
 const {TECH,tech,rows,cfg}=json('results'), months=json('months')
-const reference=JSON.parse(fs.readFileSync(new URL('./reference.json',import.meta.url)))
+const reference=JSON.parse(fs.readFileSync(new URL('./verification/reference.json',import.meta.url)))
+assert.deepEqual(cfg,expectedCfg)
+assert.equal(TECH.filter(t=>t.fixed).length,initialResearch?18:0)
 assert.equal(months.length,1200)
 assert.equal(rows.length,100)
 const trace=fs.readFileSync(path('travel.bin'))
@@ -44,8 +47,14 @@ for(const t of TECH){
  assert(log.findLast(e=>e.step===5).actor!==t.audit.author)
  for(const dep of t.needs)assert(TECH.find(d=>d.key===dep).audit.events.at(-1).m<log[0].m)
 }
-for(const [name,expected] of Object.entries(reference.sha256)){
+if(experimental){
+ const proposals=json('proposals')
+ assert.equal(proposals.length,TECH.filter(t=>!t.fixed).length)
+ for(const {t,ballots} of proposals)assert(ballots.some(([id,title])=>id===t.author&&title===t.title))
+ console.log('Experiment:',outputDir,'(structural checks only)')
+}
+if(!experimental)for(const [name,expected] of Object.entries(reference.sha256)){
  const actual=createHash('sha256').update(fs.readFileSync(path(name))).digest('hex')
  assert.equal(actual,expected,name)
 }
-console.log('PASS',{alive,decisions,approved:tech.length,files:Object.keys(reference.sha256).length})
+console.log('PASS',{alive,decisions,approved:tech.length,files:experimental?0:Object.keys(reference.sha256).length})

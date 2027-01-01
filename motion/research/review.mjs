@@ -25,7 +25,7 @@ export function review(w,t,lab,tech,pain){
  const m=w.m,lead=lab.lead[t.key],score=lab.progress[t.key]
  if(!t.audit){
   const author=t.author??lead
-  const [problem,principle,limit]=plans[t.key]??[problems[t.field],t.needs.map(k=>tech.find(d=>d.key===k).title).join(' + ')+' → '+t.item,'공급 용량']
+  const [problem,principle,limit]=plans[t.key]??[problems[t.field],t.needs.length?t.needs.map(k=>tech.find(d=>d.key===k).title).join(' + ')+' → '+t.item:t.title,'공급 용량']
   t.audit={author,problem,principle,limit,stage:2,attempt:0,load:.78+.018*t.cost,capacity:.86+.24*w.open[author],budget:1+.25*w.cons[author],events:[{m:t.m??m,step:1,actor:author,detail:problem+' · '+principle}]}
  }
  const a=t.audit

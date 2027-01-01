@@ -1,7 +1,8 @@
+import {initialResearch} from '../config/scenario.mjs'
 import {review} from './review.mjs'
 import {seeds} from './seeds.mjs'
 const names=['AI 주치의','자율주행 택시','저궤도 위성 인터넷','주 4일제 업무 자동화','하늘을 나는 자동차','핵융합 발전','달 기지','노화 지연 치료','우주 엘리베이터','화성 정착촌','기후 조절 위성','뇌·컴퓨터 연결','100층 수직 농장','수명 연장 연구','서울–부산 하이퍼루프','궤도 호텔','해상 도시','성간 탐사선']
-export const TECH=seeds.map((s,i)=>({...s,title:names[i],originalCost:s.cost,cost:Math.ceil(Math.sqrt(2*s.cost)),fixed:true}))
+export const TECH=(initialResearch?seeds:[]).map((s,i)=>({...s,title:names[i],originalCost:s.cost,cost:Math.ceil(Math.sqrt(2*s.cost)),fixed:true}))
 // Each capability opens new design choices in compatible application areas.
 const branches=[
  ['aiDoctor','웨어러블','health work social','보행 보조기|수면 코치|수어 통역 장갑|산업용 근력 보조복|열사병 경보 밴드'],
@@ -35,7 +36,7 @@ export class Lab{
   if(w.m%24)return
   const fields=Object.keys(DEMAND),freq=fields.map(f=>TECH.filter(t=>!t.fixed&&t.field===f).length)
   const options=new Map(),ballots=[]
-  const available=branches.filter(b=>w.has(b.key)).map(b=>({...b,items:b.items.filter(item=>!TECH.some(t=>t.item===item))})).filter(b=>b.items.length)
+  const available=branches.filter(b=>!initialResearch||w.has(b.key)).map(b=>({...b,items:b.items.filter(item=>!TECH.some(t=>t.item===item))})).filter(b=>b.items.length)
   const choices=fields.map(f=>available.filter(b=>b.fields.includes(f)))
   const donors=fields.map(f=>TECH.filter(t=>!t.fixed&&w.has(t.key)&&t.field!==f))
   const pick=a=>a[Math.floor(draw()*a.length)]
@@ -50,7 +51,7 @@ export class Lab{
    if(!options.has(item))options.set(item,{item,votes:0,variants:new Map()})
    const o=options.get(item)
    o.votes++
-   if(!o.variants.has(title))o.variants.set(title,{title,field,author:i,needs:[b.key,...(donor?[donor.key]:[])],support:0})
+   if(!o.variants.has(title))o.variants.set(title,{title,field,author:i,needs:[...(initialResearch?[b.key]:[]),...(donor?[donor.key]:[])],support:0})
    o.variants.get(title).support++
    ballots.push([i,title])
   }

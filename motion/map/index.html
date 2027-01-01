@@ -34,8 +34,8 @@ nav button{font-size:13px;white-space:nowrap}#ideaFilters{display:grid;grid-temp
 <section id="initialPanel"><h2>기술 연표</h2><p>모의 상용화 심사를 통과한 순서입니다. 기술을 선택하면 해당 월의 지도와 연구 기록이 열립니다.</p><div id="timeline"></div></section>
 <section id="peoplePanel" hidden><div class="line"><h2>주민 기록</h2><label>ID <input id="id" type="number" min="0" value="8300"></label><button id="find">조회</button></div>
 <p id="person"></p><div id="events"></div><details><summary>개인별 행동 횟수와 학습 가중치</summary><pre id="weights"></pre></details></section>
-<section id="researchPanel" hidden><h2 id="techCount">모의 연구 기록</h2><p id="techTotals"></p><small>초기 과제 우선 · 연구 자원 1.6배 · 재설계 최대 3회. 주민 제안은 정해진 응용 대상과 기술 특성을 조합합니다. 부하와 비용은 가상 지수입니다. 실제 성능이나 실현 가능성은 검증하지 않았습니다.</small>
-<p id="lineage"></p><div id="proof"></div><details><summary>월별 인원과 점수 계산 보기</summary><small>도시 연구량 = 연구 참여 비율 ÷ 0.15 × (1 − 평균 스트레스 ÷ 200) × (1 + 0.04 × 이전 달까지 기준을 넘은 건수, 최대 18건 적용) × 0.25 × 1.6. 연구 참여 비율은 월말 연령·생존 조건을 적용합니다. 월초 배정 인원의 비중만큼 과제에 나눕니다.</small><div style="max-height:205px;overflow:auto"><table style="width:100%;text-align:right;font-variant-numeric:tabular-nums"><thead><tr><th>연월</th><th>배정/전체</th><th>도시 연구량</th><th>증가</th><th>누적</th></tr></thead><tbody id="ledger"></tbody></table></div></details>
+<section id="researchPanel" hidden><h2 id="techCount">모의 연구 기록</h2><p id="techTotals"></p><small><span id="researchMode"></span> · 연구 자원 <span class="multiplier"></span>배 · 재설계 최대 3회. 주민 제안은 정해진 응용 대상과 기술 특성을 조합합니다. 부하와 비용은 가상 지수입니다. 실제 성능이나 실현 가능성은 검증하지 않았습니다.</small>
+<p id="lineage"></p><div id="proof"></div><details><summary>월별 인원과 점수 계산 보기</summary><small>도시 연구량 = 연구 참여 비율 ÷ 0.15 × (1 − 평균 스트레스 ÷ 200) × (1 + 0.04 × 이전 달까지 기준을 넘은 건수, 최대 18건 적용) × 0.25 × <span class="multiplier"></span>. 연구 참여 비율은 월말 연령·생존 조건을 적용합니다. 월초 배정 인원의 비중만큼 과제에 나눕니다.</small><div style="max-height:205px;overflow:auto"><table style="width:100%;text-align:right;font-variant-numeric:tabular-nums"><thead><tr><th>연월</th><th>배정/전체</th><th>도시 연구량</th><th>증가</th><th>누적</th></tr></thead><tbody id="ledger"></tbody></table></div></details>
 <label><input type="checkbox" id="newOnly"> 주민 발명만 보기</label><div id="tech"></div><details><summary id="pendingCount"></summary><div id="pending"></div></details></section></aside></main><footer>
 <p id="summary"></p><p>단일 가상 시나리오입니다. 각자 가중치 24개를 가진 주민이 휴식·교류·연구를 선택합니다. 만남과 결혼은 확률 규칙을 따릅니다. 언어 모델 호출은 없습니다.</p>
 <details><summary>실행 데이터 내려받기</summary><div id="links"></div></details></footer>
@@ -51,6 +51,13 @@ async function monitor(){
 $('run').onclick=async()=>{$('run').disabled=true;$('log').textContent='계산 시작…';await fetch('run',{method:'POST',headers:{'x-run':'1'}});monitor()}
 if((await fetch('status').then(r=>r.json())).running){monitor();throw Error('계산 중')}
 const [R,M,J,F,T,V,B]=await Promise.all([...['results','months','journal','first','runtime','verification'].map(get),fetch('travel.bin').then(r=>r.arrayBuffer()).then(b=>new Uint8Array(b))])
+const initialCount=R.TECH.filter(t=>t.fixed).length
+$('researchMode').textContent=initialCount?'초기 과제 우선':'주민 제안만 사용'
+for(const el of document.querySelectorAll('.multiplier'))el.textContent=R.cfg.tech
+if(!initialCount){
+ document.querySelector('[data-panel="initialPanel"]').remove()
+ $('initialPanel').remove()
+}
 const total=k=>R.rows.reduce((s,r)=>s+r[k],0),district=i=>R.layout[i][0]+'구'
 $('stats').innerHTML=[['시작 주민',fmt(M[0].alive)+'명'],['100년간 행동',fmt(T.decisions)+'건'],['결혼',fmt(total('marriages'))+'쌍'],['출생',fmt(total('births'))+'명'],['2125년 말',fmt(R.rows.at(-1).alive)+'명'],['계산 시간',T.seconds.toFixed(2)+'초']].map(([k,v])=>'<div><small>'+k+'</small><strong>'+v+'</strong></div>').join('')
 $('summary').textContent='초기 주민 10,000명 모두 행동 선택 · '+fmt(T.changed)+'명 가중치 변화 · 첫 달 사망 '+T.diedFirst+'명은 학습 전 종료 · 유입 '+fmt(total('inflow'))+'명 · 사망 '+fmt(total('deaths'))+'명 · 동일 시드 재검증 '+V.total.toFixed(2)+'초'
@@ -348,7 +355,7 @@ const at=k=>milestones.find(t=>t.key===({doctor:'aiDoctor',fly:'flying'}[k]||k))
 const pending=R.TECH.filter(d=>!milestones.some(t=>t.key===d.key))
 const generated=milestones.filter(t=>!t.fixed).length
 $('techCount').textContent='모의 상용화 통과 '+milestones.length+'개 · 주민 제안 '+generated+'개'
-$('techTotals').textContent='초기 후보 18개 중 '+(milestones.length-generated)+'개, 주민이 조합한 후보 '+R.TECH.filter(t=>!t.fixed).length+'개 중 '+generated+'개가 심사를 통과했습니다.'
+$('techTotals').textContent='초기 후보 '+initialCount+'개 중 '+(milestones.length-generated)+'개, 주민이 조합한 후보 '+R.TECH.filter(t=>!t.fixed).length+'개 중 '+generated+'개가 심사를 통과했습니다.'
 $('pendingCount').textContent='미통과 후보 '+pending.length+'개'
 const guides={
  aiDoctor:['진료 전에 증상과 기록을 정리하는 AI','환자가 말한 증상과 과거 기록에서 주의할 변화를 찾아 의료진에게 보여 줍니다. 이 시나리오에서는 진료 순서를 정하는 데 활용합니다.','잘못된 분류를 의료진이 확인하고 환자의 기록을 보호해야 합니다.'],
@@ -480,7 +487,7 @@ function effects(now){
  if(lastEvent!==idx){
   epoch=now;lastEvent=idx
   const activeSeed=initialMilestones.findLastIndex(s=>s.at<=m)
-  Array.from($('timeline').children).forEach((el,i)=>el.setAttribute('aria-current',i===activeSeed))
+  Array.from($('timeline')?.children||[]).forEach((el,i)=>el.setAttribute('aria-current',i===activeSeed))
   const items=$('tech').children
   for(let i=0;i<items.length;i++)items[i].classList.toggle('active',i===idx)
   if(t&&items[idx].offsetHeight)$('tech').scrollTop+=items[idx].getBoundingClientRect().top-$('tech').getBoundingClientRect().top
@@ -541,7 +548,7 @@ requestAnimationFrame(effects)
 const initialMilestones=milestones.filter(t=>t.fixed)
 const seedOpen=document.createElement('button')
 seedOpen.id='seedOpen';seedOpen.textContent='초기 기술 18개'
-$('shortcuts').prepend(seedOpen)
+if(initialCount)$('shortcuts').prepend(seedOpen)
 const ideaOpen=document.createElement('button')
 ideaOpen.id='ideaOpen'
 $('actions').append(ideaOpen)
@@ -636,7 +643,7 @@ category('달·우주',{
  '진동 흡수 소재':'궤도 운송 중 화물에 전달되는 흔들림을 줄이는 소재',
  '무중력 화물함':'미세중력에서 화물이 떠다니지 않도록 고정하는 보관함'
 })
-const previous=t=>t.needs.map(k=>R.TECH.find(d=>d.key===k).title).join(' + ')
+const previous=t=>t.needs.map(k=>R.TECH.find(d=>d.key===k).title).join(' + ')||'선행 과제 없음'
 const proposals=R.TECH.filter(t=>!t.fixed).map(t=>{
  const [group,note]=usesByName.get(t.item)||['기타',t.item+'에 '+previous(t)+' 기술을 적용하는 구상']
  const passed=milestones.find(v=>v.key===t.key)
@@ -686,5 +693,7 @@ $('ideaCsv').onclick=()=>{
 ideaOpen.textContent='AI 제안 '+proposals.length+'개'
 ideaOpen.onclick=()=>{showPanel('ideaPanel');$('ideaPanel').parentElement.scrollIntoView({block:'start'})}
 listIdeas()
+if(!initialCount)showPanel('ideaPanel')
+$('summary').textContent='초기 과제 '+initialCount+'개 · 연구 자원 '+R.cfg.tech+'배 · 시드 '+R.cfg.seed+' · '+$('summary').textContent
 await select(id)
 </script></html>
