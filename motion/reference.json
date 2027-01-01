@@ -1,0 +1,14 @@
+{
+  "node": "v22.12.0",
+  "sha256": {
+    "agents.json": "95c990ad5ec8a42e493d68b353f87e50f1b9ce90c68e6cdb81afb6feb317e49f",
+    "first.json": "c9e57f438f975dab08d54302447ce0b58593d42e7ff50655af128d0abc93c407",
+    "initial.json": "5e77f8dd7d6cfcfd8978367ce015e6dabb495300cd50fc3e99bce547651543da",
+    "journal.json": "0451cb616c3d1085cb3d2e7003388d0d1f3ad57f9eedbc7ea50e6f74f02c4aca",
+    "months.json": "f3888636b66a13fc7e9a67d01f6615640ec9bbf02a621dc67d40ec1bd1390185",
+    "proposals.json": "7830068ee0b2642a9b29aa3a5d4922e01679e30616e4e98bbfc9e5e1f77d3415",
+    "results.json": "09a87c61f37f0661c42585ac0d1a5376aa7f7ae06543b3a0982438f7172c7f20",
+    "settings.json": "6e288ddb8ba9ae697f9dea45c81b3c64cdbcf0b13f76e63935816cb5123f39a9",
+    "travel.bin": "3bdce95d2bff3938d1fd0d490d826ad005238005a62b90cb8315dd251a80685d"
+  }
+}

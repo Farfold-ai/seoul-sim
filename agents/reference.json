@@ -1,0 +1,4806 @@
+{
+  "cfg": {
+    "population": 10000,
+    "seed": 7,
+    "slots": 20,
+    "extraversion": 0.5,
+    "volatility": 0.5,
+    "marriage": 0.5,
+    "birth": 0.4,
+    "workload": 0.5,
+    "tech": 1,
+    "migration": 0.5
+  },
+  "months": 1200,
+  "rows": [
+    {
+      "year": 2027,
+      "alive": 10011,
+      "married": 0,
+      "dating": 162,
+      "kids": 0,
+      "old": 1578,
+      "births": 0,
+      "deaths": 128,
+      "inflow": 139,
+      "marriages": 0,
+      "breakups": 0,
+      "capped": 0,
+      "lonely": 34.5,
+      "happy": 65.5,
+      "stress": 9.6,
+      "lonelyHigh": 6.8,
+      "friends": 4.17,
+      "actions": [
+        29241,
+        72819,
+        17293
+      ]
+    },
+    {
+      "year": 2028,
+      "alive": 10026,
+      "married": 52,
+      "dating": 606,
+      "kids": 2,
+      "old": 1705,
+      "births": 2,
+      "deaths": 156,
+      "inflow": 169,
+      "marriages": 26,
+      "breakups": 0,
+      "capped": 0,
+      "lonely": 33.4,
+      "happy": 66,
+      "stress": 9.6,
+      "lonelyHigh": 7,
+      "friends": 6.09,
+      "actions": [
+        26763,
+        74774,
+        17830
+      ]
+    },
+    {
+      "year": 2029,
+      "alive": 10069,
+      "married": 386,
+      "dating": 618,
+      "kids": 8,
+      "old": 1799,
+      "births": 6,
+      "deaths": 132,
+      "inflow": 169,
+      "marriages": 169,
+      "breakups": 1,
+      "capped": 0,
+      "lonely": 32.3,
+      "happy": 66.4,
+      "stress": 9.5,
+      "lonelyHigh": 6.3,
+      "friends": 6.49,
+      "actions": [
+        26467,
+        75572,
+        17519
+      ]
+    },
+    {
+      "year": 2030,
+      "alive": 10078,
+      "married": 756,
+      "dating": 508,
+      "kids": 32,
+      "old": 1725,
+      "births": 24,
+      "deaths": 147,
+      "inflow": 132,
+      "marriages": 192,
+      "breakups": 5,
+      "capped": 0,
+      "lonely": 31.3,
+      "happy": 66.9,
+      "stress": 9.3,
+      "lonelyHigh": 6,
+      "friends": 6.61,
+      "actions": [
+        25908,
+        76966,
+        17016
+      ]
+    },
+    {
+      "year": 2031,
+      "alive": 10141,
+      "married": 1074,
+      "dating": 360,
+      "kids": 78,
+      "old": 1792,
+      "births": 46,
+      "deaths": 150,
+      "inflow": 167,
+      "marriages": 169,
+      "breakups": 3,
+      "capped": 0,
+      "lonely": 30.5,
+      "happy": 67,
+      "stress": 9.5,
+      "lonelyHigh": 5.4,
+      "friends": 6.61,
+      "actions": [
+        25033,
+        78214,
+        16503
+      ]
+    },
+    {
+      "year": 2032,
+      "alive": 10189,
+      "married": 1280,
+      "dating": 270,
+      "kids": 138,
+      "old": 1863,
+      "births": 60,
+      "deaths": 146,
+      "inflow": 134,
+      "marriages": 117,
+      "breakups": 6,
+      "capped": 0,
+      "lonely": 30.1,
+      "happy": 67.1,
+      "stress": 9.4,
+      "lonelyHigh": 5.3,
+      "friends": 6.59,
+      "actions": [
+        24477,
+        79464,
+        15986
+      ]
+    },
+    {
+      "year": 2033,
+      "alive": 10178,
+      "married": 1406,
+      "dating": 182,
+      "kids": 204,
+      "old": 1883,
+      "births": 66,
+      "deaths": 208,
+      "inflow": 131,
+      "marriages": 95,
+      "breakups": 6,
+      "capped": 0,
+      "lonely": 29.9,
+      "happy": 67,
+      "stress": 9.6,
+      "lonelyHigh": 5.7,
+      "friends": 6.55,
+      "actions": [
+        23329,
+        80678,
+        15419
+      ]
+    },
+    {
+      "year": 2034,
+      "alive": 10209,
+      "married": 1500,
+      "dating": 134,
+      "kids": 262,
+      "old": 1920,
+      "births": 61,
+      "deaths": 183,
+      "inflow": 153,
+      "marriages": 60,
+      "breakups": 9,
+      "capped": 0,
+      "lonely": 29.7,
+      "happy": 67,
+      "stress": 9.7,
+      "lonelyHigh": 5,
+      "friends": 6.48,
+      "actions": [
+        22531,
+        81405,
+        14758
+      ]
+    },
+    {
+      "year": 2035,
+      "alive": 10214,
+      "married": 1512,
+      "dating": 94,
+      "kids": 326,
+      "old": 1921,
+      "births": 68,
+      "deaths": 218,
+      "inflow": 155,
+      "marriages": 39,
+      "breakups": 5,
+      "capped": 0,
+      "lonely": 29.8,
+      "happy": 66.8,
+      "stress": 9.8,
+      "lonelyHigh": 5.4,
+      "friends": 6.43,
+      "actions": [
+        21655,
+        82474,
+        14088
+      ]
+    },
+    {
+      "year": 2036,
+      "alive": 10210,
+      "married": 1494,
+      "dating": 138,
+      "kids": 373,
+      "old": 1920,
+      "births": 55,
+      "deaths": 222,
+      "inflow": 163,
+      "marriages": 23,
+      "breakups": 5,
+      "capped": 0,
+      "lonely": 29.5,
+      "happy": 66.9,
+      "stress": 9.9,
+      "lonelyHigh": 5.2,
+      "friends": 6.37,
+      "actions": [
+        20961,
+        82808,
+        13635
+      ]
+    },
+    {
+      "year": 2037,
+      "alive": 10211,
+      "married": 1508,
+      "dating": 128,
+      "kids": 418,
+      "old": 1918,
+      "births": 71,
+      "deaths": 215,
+      "inflow": 145,
+      "marriages": 35,
+      "breakups": 10,
+      "capped": 0,
+      "lonely": 29.3,
+      "happy": 67,
+      "stress": 10,
+      "lonelyHigh": 5.2,
+      "friends": 6.34,
+      "actions": [
+        20027,
+        83809,
+        13211
+      ]
+    },
+    {
+      "year": 2038,
+      "alive": 10225,
+      "married": 1546,
+      "dating": 106,
+      "kids": 460,
+      "old": 1959,
+      "births": 88,
+      "deaths": 197,
+      "inflow": 123,
+      "marriages": 47,
+      "breakups": 5,
+      "capped": 0,
+      "lonely": 29.3,
+      "happy": 67,
+      "stress": 10,
+      "lonelyHigh": 4.9,
+      "friends": 6.33,
+      "actions": [
+        19508,
+        84471,
+        12716
+      ]
+    },
+    {
+      "year": 2039,
+      "alive": 10250,
+      "married": 1548,
+      "dating": 120,
+      "kids": 481,
+      "old": 1928,
+      "births": 81,
+      "deaths": 234,
+      "inflow": 178,
+      "marriages": 26,
+      "breakups": 2,
+      "capped": 0,
+      "lonely": 29.2,
+      "happy": 66.9,
+      "stress": 10.2,
+      "lonelyHigh": 5.1,
+      "friends": 6.27,
+      "actions": [
+        18750,
+        85013,
+        12482
+      ]
+    },
+    {
+      "year": 2040,
+      "alive": 10231,
+      "married": 1552,
+      "dating": 108,
+      "kids": 477,
+      "old": 1930,
+      "births": 63,
+      "deaths": 231,
+      "inflow": 149,
+      "marriages": 34,
+      "breakups": 10,
+      "capped": 0,
+      "lonely": 29.2,
+      "happy": 67,
+      "stress": 10.1,
+      "lonelyHigh": 4.8,
+      "friends": 6.27,
+      "actions": [
+        18428,
+        86024,
+        11887
+      ]
+    },
+    {
+      "year": 2041,
+      "alive": 10210,
+      "married": 1574,
+      "dating": 104,
+      "kids": 471,
+      "old": 1919,
+      "births": 55,
+      "deaths": 224,
+      "inflow": 148,
+      "marriages": 33,
+      "breakups": 8,
+      "capped": 0,
+      "lonely": 27.9,
+      "happy": 68.3,
+      "stress": 10.1,
+      "lonelyHigh": 4.1,
+      "friends": 6.28,
+      "actions": [
+        17980,
+        86692,
+        11538
+      ]
+    },
+    {
+      "year": 2042,
+      "alive": 10227,
+      "married": 1590,
+      "dating": 104,
+      "kids": 474,
+      "old": 1925,
+      "births": 72,
+      "deaths": 220,
+      "inflow": 165,
+      "marriages": 29,
+      "breakups": 3,
+      "capped": 0,
+      "lonely": 27.8,
+      "happy": 68.4,
+      "stress": 10.2,
+      "lonelyHigh": 4.1,
+      "friends": 6.27,
+      "actions": [
+        18153,
+        86470,
+        11475
+      ]
+    },
+    {
+      "year": 2043,
+      "alive": 10141,
+      "married": 1592,
+      "dating": 120,
+      "kids": 465,
+      "old": 1885,
+      "births": 45,
+      "deaths": 257,
+      "inflow": 126,
+      "marriages": 29,
+      "breakups": 5,
+      "capped": 0,
+      "lonely": 27.6,
+      "happy": 68.5,
+      "stress": 10.1,
+      "lonelyHigh": 3.7,
+      "friends": 6.32,
+      "actions": [
+        17621,
+        87014,
+        11326
+      ]
+    },
+    {
+      "year": 2044,
+      "alive": 10159,
+      "married": 1614,
+      "dating": 118,
+      "kids": 439,
+      "old": 1890,
+      "births": 46,
+      "deaths": 221,
+      "inflow": 193,
+      "marriages": 37,
+      "breakups": 1,
+      "capped": 0,
+      "lonely": 26.4,
+      "happy": 69.7,
+      "stress": 10.2,
+      "lonelyHigh": 3.1,
+      "friends": 6.32,
+      "actions": [
+        17663,
+        86449,
+        11269
+      ]
+    },
+    {
+      "year": 2045,
+      "alive": 10119,
+      "married": 1614,
+      "dating": 110,
+      "kids": 403,
+      "old": 1852,
+      "births": 53,
+      "deaths": 245,
+      "inflow": 152,
+      "marriages": 35,
+      "breakups": 2,
+      "capped": 0,
+      "lonely": 26.4,
+      "happy": 69.8,
+      "stress": 10.1,
+      "lonelyHigh": 3.3,
+      "friends": 6.35,
+      "actions": [
+        17611,
+        87332,
+        10749
+      ]
+    },
+    {
+      "year": 2046,
+      "alive": 10110,
+      "married": 1608,
+      "dating": 120,
+      "kids": 372,
+      "old": 1833,
+      "births": 53,
+      "deaths": 236,
+      "inflow": 174,
+      "marriages": 32,
+      "breakups": 3,
+      "capped": 0,
+      "lonely": 26.3,
+      "happy": 70,
+      "stress": 10.1,
+      "lonelyHigh": 3,
+      "friends": 6.35,
+      "actions": [
+        17223,
+        88064,
+        10426
+      ]
+    },
+    {
+      "year": 2047,
+      "alive": 10076,
+      "married": 1632,
+      "dating": 112,
+      "kids": 351,
+      "old": 1826,
+      "births": 43,
+      "deaths": 221,
+      "inflow": 144,
+      "marriages": 39,
+      "breakups": 7,
+      "capped": 0,
+      "lonely": 26,
+      "happy": 70.2,
+      "stress": 10,
+      "lonelyHigh": 2.8,
+      "friends": 6.39,
+      "actions": [
+        17115,
+        88651,
+        10221
+      ]
+    },
+    {
+      "year": 2048,
+      "alive": 10020,
+      "married": 1642,
+      "dating": 96,
+      "kids": 342,
+      "old": 1818,
+      "births": 43,
+      "deaths": 249,
+      "inflow": 150,
+      "marriages": 39,
+      "breakups": 1,
+      "capped": 0,
+      "lonely": 26,
+      "happy": 70.5,
+      "stress": 9.4,
+      "lonelyHigh": 3.1,
+      "friends": 6.42,
+      "actions": [
+        16576,
+        89057,
+        10020
+      ]
+    },
+    {
+      "year": 2049,
+      "alive": 10028,
+      "married": 1662,
+      "dating": 98,
+      "kids": 308,
+      "old": 1846,
+      "births": 35,
+      "deaths": 209,
+      "inflow": 182,
+      "marriages": 31,
+      "breakups": 2,
+      "capped": 0,
+      "lonely": 25.8,
+      "happy": 70.6,
+      "stress": 9.4,
+      "lonelyHigh": 3,
+      "friends": 6.4,
+      "actions": [
+        16134,
+        89296,
+        9909
+      ]
+    },
+    {
+      "year": 2050,
+      "alive": 10013,
+      "married": 1660,
+      "dating": 88,
+      "kids": 297,
+      "old": 1850,
+      "births": 34,
+      "deaths": 222,
+      "inflow": 173,
+      "marriages": 35,
+      "breakups": 3,
+      "capped": 0,
+      "lonely": 25.6,
+      "happy": 70.8,
+      "stress": 9.3,
+      "lonelyHigh": 3.1,
+      "friends": 6.42,
+      "actions": [
+        16037,
+        89878,
+        9724
+      ]
+    },
+    {
+      "year": 2051,
+      "alive": 9986,
+      "married": 1642,
+      "dating": 116,
+      "kids": 271,
+      "old": 1831,
+      "births": 17,
+      "deaths": 234,
+      "inflow": 190,
+      "marriages": 23,
+      "breakups": 2,
+      "capped": 0,
+      "lonely": 25.6,
+      "happy": 70.9,
+      "stress": 9.3,
+      "lonelyHigh": 2.7,
+      "friends": 6.44,
+      "actions": [
+        15635,
+        90249,
+        9700
+      ]
+    },
+    {
+      "year": 2052,
+      "alive": 9962,
+      "married": 1638,
+      "dating": 114,
+      "kids": 248,
+      "old": 1819,
+      "births": 31,
+      "deaths": 234,
+      "inflow": 179,
+      "marriages": 36,
+      "breakups": 2,
+      "capped": 0,
+      "lonely": 25.7,
+      "happy": 70.9,
+      "stress": 9.3,
+      "lonelyHigh": 3.1,
+      "friends": 6.46,
+      "actions": [
+        15478,
+        90346,
+        9866
+      ]
+    },
+    {
+      "year": 2053,
+      "alive": 9919,
+      "married": 1660,
+      "dating": 86,
+      "kids": 211,
+      "old": 1824,
+      "births": 13,
+      "deaths": 204,
+      "inflow": 148,
+      "marriages": 38,
+      "breakups": 6,
+      "capped": 0,
+      "lonely": 25.7,
+      "happy": 71,
+      "stress": 9.1,
+      "lonelyHigh": 3.1,
+      "friends": 6.5,
+      "actions": [
+        15257,
+        90737,
+        9694
+      ]
+    },
+    {
+      "year": 2054,
+      "alive": 9891,
+      "married": 1652,
+      "dating": 82,
+      "kids": 196,
+      "old": 1809,
+      "births": 28,
+      "deaths": 212,
+      "inflow": 156,
+      "marriages": 27,
+      "breakups": 1,
+      "capped": 0,
+      "lonely": 25.3,
+      "happy": 71.3,
+      "stress": 9.1,
+      "lonelyHigh": 2.8,
+      "friends": 6.5,
+      "actions": [
+        15125,
+        90958,
+        9531
+      ]
+    },
+    {
+      "year": 2055,
+      "alive": 9854,
+      "married": 1634,
+      "dating": 86,
+      "kids": 171,
+      "old": 1816,
+      "births": 18,
+      "deaths": 218,
+      "inflow": 163,
+      "marriages": 22,
+      "breakups": 4,
+      "capped": 0,
+      "lonely": 25.3,
+      "happy": 71.3,
+      "stress": 9.1,
+      "lonelyHigh": 2.9,
+      "friends": 6.53,
+      "actions": [
+        14742,
+        91124,
+        9564
+      ]
+    },
+    {
+      "year": 2056,
+      "alive": 9816,
+      "married": 1632,
+      "dating": 116,
+      "kids": 174,
+      "old": 1795,
+      "births": 37,
+      "deaths": 221,
+      "inflow": 146,
+      "marriages": 29,
+      "breakups": 2,
+      "capped": 0,
+      "lonely": 25.3,
+      "happy": 71.4,
+      "stress": 9,
+      "lonelyHigh": 2.8,
+      "friends": 6.55,
+      "actions": [
+        14553,
+        90934,
+        9536
+      ]
+    },
+    {
+      "year": 2057,
+      "alive": 9790,
+      "married": 1608,
+      "dating": 102,
+      "kids": 166,
+      "old": 1788,
+      "births": 27,
+      "deaths": 208,
+      "inflow": 155,
+      "marriages": 27,
+      "breakups": 2,
+      "capped": 0,
+      "lonely": 25.2,
+      "happy": 71.4,
+      "stress": 9,
+      "lonelyHigh": 2.7,
+      "friends": 6.54,
+      "actions": [
+        14291,
+        90740,
+        9619
+      ]
+    },
+    {
+      "year": 2058,
+      "alive": 9811,
+      "married": 1628,
+      "dating": 88,
+      "kids": 184,
+      "old": 1800,
+      "births": 36,
+      "deaths": 208,
+      "inflow": 193,
+      "marriages": 33,
+      "breakups": 3,
+      "capped": 0,
+      "lonely": 25.3,
+      "happy": 71.3,
+      "stress": 9.1,
+      "lonelyHigh": 2.7,
+      "friends": 6.51,
+      "actions": [
+        14033,
+        90953,
+        9550
+      ]
+    },
+    {
+      "year": 2059,
+      "alive": 9806,
+      "married": 1622,
+      "dating": 118,
+      "kids": 183,
+      "old": 1794,
+      "births": 30,
+      "deaths": 223,
+      "inflow": 188,
+      "marriages": 24,
+      "breakups": 0,
+      "capped": 0,
+      "lonely": 25.3,
+      "happy": 71.3,
+      "stress": 9.1,
+      "lonelyHigh": 2.7,
+      "friends": 6.52,
+      "actions": [
+        14111,
+        90820,
+        9530
+      ]
+    },
+    {
+      "year": 2060,
+      "alive": 9785,
+      "married": 1630,
+      "dating": 124,
+      "kids": 196,
+      "old": 1789,
+      "births": 27,
+      "deaths": 222,
+      "inflow": 174,
+      "marriages": 32,
+      "breakups": 1,
+      "capped": 0,
+      "lonely": 25.1,
+      "happy": 71.4,
+      "stress": 9.1,
+      "lonelyHigh": 2.6,
+      "friends": 6.52,
+      "actions": [
+        13815,
+        90972,
+        9496
+      ]
+    },
+    {
+      "year": 2061,
+      "alive": 9805,
+      "married": 1670,
+      "dating": 120,
+      "kids": 197,
+      "old": 1826,
+      "births": 30,
+      "deaths": 184,
+      "inflow": 174,
+      "marriages": 37,
+      "breakups": 1,
+      "capped": 0,
+      "lonely": 25,
+      "happy": 71.5,
+      "stress": 9,
+      "lonelyHigh": 2.6,
+      "friends": 6.52,
+      "actions": [
+        13820,
+        90774,
+        9675
+      ]
+    },
+    {
+      "year": 2062,
+      "alive": 9769,
+      "married": 1682,
+      "dating": 116,
+      "kids": 214,
+      "old": 1846,
+      "births": 35,
+      "deaths": 206,
+      "inflow": 135,
+      "marriages": 37,
+      "breakups": 3,
+      "capped": 0,
+      "lonely": 24.9,
+      "happy": 71.6,
+      "stress": 9,
+      "lonelyHigh": 2.6,
+      "friends": 6.54,
+      "actions": [
+        13674,
+        90962,
+        9583
+      ]
+    },
+    {
+      "year": 2063,
+      "alive": 9722,
+      "married": 1704,
+      "dating": 90,
+      "kids": 210,
+      "old": 1880,
+      "births": 30,
+      "deaths": 234,
+      "inflow": 157,
+      "marriages": 36,
+      "breakups": 2,
+      "capped": 0,
+      "lonely": 24.8,
+      "happy": 71.6,
+      "stress": 9,
+      "lonelyHigh": 2.6,
+      "friends": 6.53,
+      "actions": [
+        13487,
+        90663,
+        9435
+      ]
+    },
+    {
+      "year": 2064,
+      "alive": 9715,
+      "married": 1688,
+      "dating": 82,
+      "kids": 222,
+      "old": 1924,
+      "births": 38,
+      "deaths": 197,
+      "inflow": 152,
+      "marriages": 27,
+      "breakups": 4,
+      "capped": 0,
+      "lonely": 24.8,
+      "happy": 71.6,
+      "stress": 8.9,
+      "lonelyHigh": 2.6,
+      "friends": 6.51,
+      "actions": [
+        13380,
+        90602,
+        9312
+      ]
+    },
+    {
+      "year": 2065,
+      "alive": 9686,
+      "married": 1656,
+      "dating": 98,
+      "kids": 216,
+      "old": 1943,
+      "births": 32,
+      "deaths": 215,
+      "inflow": 154,
+      "marriages": 23,
+      "breakups": 2,
+      "capped": 0,
+      "lonely": 25,
+      "happy": 71.5,
+      "stress": 8.9,
+      "lonelyHigh": 2.6,
+      "friends": 6.5,
+      "actions": [
+        13247,
+        90343,
+        9333
+      ]
+    },
+    {
+      "year": 2066,
+      "alive": 9721,
+      "married": 1664,
+      "dating": 94,
+      "kids": 223,
+      "old": 2021,
+      "births": 38,
+      "deaths": 197,
+      "inflow": 194,
+      "marriages": 33,
+      "breakups": 3,
+      "capped": 0,
+      "lonely": 24.9,
+      "happy": 71.6,
+      "stress": 8.9,
+      "lonelyHigh": 2.7,
+      "friends": 6.47,
+      "actions": [
+        13167,
+        90414,
+        9167
+      ]
+    },
+    {
+      "year": 2067,
+      "alive": 9698,
+      "married": 1650,
+      "dating": 94,
+      "kids": 229,
+      "old": 2064,
+      "births": 32,
+      "deaths": 229,
+      "inflow": 174,
+      "marriages": 29,
+      "breakups": 1,
+      "capped": 0,
+      "lonely": 25,
+      "happy": 71.6,
+      "stress": 8.8,
+      "lonelyHigh": 2.7,
+      "friends": 6.48,
+      "actions": [
+        12974,
+        90730,
+        9142
+      ]
+    },
+    {
+      "year": 2068,
+      "alive": 9692,
+      "married": 1634,
+      "dating": 112,
+      "kids": 244,
+      "old": 2139,
+      "births": 46,
+      "deaths": 230,
+      "inflow": 178,
+      "marriages": 31,
+      "breakups": 4,
+      "capped": 0,
+      "lonely": 25,
+      "happy": 71.6,
+      "stress": 8.8,
+      "lonelyHigh": 2.7,
+      "friends": 6.46,
+      "actions": [
+        12765,
+        90446,
+        9295
+      ]
+    },
+    {
+      "year": 2069,
+      "alive": 9670,
+      "married": 1646,
+      "dating": 134,
+      "kids": 255,
+      "old": 2207,
+      "births": 46,
+      "deaths": 211,
+      "inflow": 143,
+      "marriages": 25,
+      "breakups": 3,
+      "capped": 0,
+      "lonely": 24.9,
+      "happy": 71.6,
+      "stress": 8.7,
+      "lonelyHigh": 2.8,
+      "friends": 6.47,
+      "actions": [
+        13040,
+        90213,
+        9202
+      ]
+    },
+    {
+      "year": 2070,
+      "alive": 9645,
+      "married": 1652,
+      "dating": 102,
+      "kids": 262,
+      "old": 2264,
+      "births": 35,
+      "deaths": 235,
+      "inflow": 175,
+      "marriages": 48,
+      "breakups": 1,
+      "capped": 0,
+      "lonely": 25,
+      "happy": 71.5,
+      "stress": 8.7,
+      "lonelyHigh": 2.8,
+      "friends": 6.45,
+      "actions": [
+        12521,
+        90280,
+        9068
+      ]
+    },
+    {
+      "year": 2071,
+      "alive": 9654,
+      "married": 1644,
+      "dating": 102,
+      "kids": 278,
+      "old": 2355,
+      "births": 54,
+      "deaths": 203,
+      "inflow": 158,
+      "marriages": 32,
+      "breakups": 5,
+      "capped": 0,
+      "lonely": 25.2,
+      "happy": 71.5,
+      "stress": 8.6,
+      "lonelyHigh": 2.9,
+      "friends": 6.45,
+      "actions": [
+        12765,
+        89992,
+        8976
+      ]
+    },
+    {
+      "year": 2072,
+      "alive": 9630,
+      "married": 1632,
+      "dating": 124,
+      "kids": 285,
+      "old": 2438,
+      "births": 41,
+      "deaths": 219,
+      "inflow": 154,
+      "marriages": 31,
+      "breakups": 3,
+      "capped": 0,
+      "lonely": 25,
+      "happy": 71.7,
+      "stress": 8.6,
+      "lonelyHigh": 2.6,
+      "friends": 6.45,
+      "actions": [
+        12640,
+        90102,
+        8669
+      ]
+    },
+    {
+      "year": 2073,
+      "alive": 9626,
+      "married": 1634,
+      "dating": 112,
+      "kids": 290,
+      "old": 2506,
+      "births": 44,
+      "deaths": 215,
+      "inflow": 167,
+      "marriages": 39,
+      "breakups": 4,
+      "capped": 0,
+      "lonely": 25,
+      "happy": 71.6,
+      "stress": 8.5,
+      "lonelyHigh": 2.6,
+      "friends": 6.43,
+      "actions": [
+        12449,
+        89790,
+        8863
+      ]
+    },
+    {
+      "year": 2074,
+      "alive": 9605,
+      "married": 1622,
+      "dating": 120,
+      "kids": 312,
+      "old": 2567,
+      "births": 53,
+      "deaths": 230,
+      "inflow": 156,
+      "marriages": 31,
+      "breakups": 4,
+      "capped": 0,
+      "lonely": 25.1,
+      "happy": 71.6,
+      "stress": 8.4,
+      "lonelyHigh": 2.3,
+      "friends": 6.42,
+      "actions": [
+        12599,
+        89512,
+        8748
+      ]
+    },
+    {
+      "year": 2075,
+      "alive": 9607,
+      "married": 1574,
+      "dating": 148,
+      "kids": 313,
+      "old": 2518,
+      "births": 46,
+      "deaths": 229,
+      "inflow": 185,
+      "marriages": 26,
+      "breakups": 1,
+      "capped": 0,
+      "lonely": 25.2,
+      "happy": 71.5,
+      "stress": 8.6,
+      "lonelyHigh": 2.6,
+      "friends": 6.4,
+      "actions": [
+        12466,
+        89422,
+        8578
+      ]
+    },
+    {
+      "year": 2076,
+      "alive": 9598,
+      "married": 1596,
+      "dating": 136,
+      "kids": 309,
+      "old": 2456,
+      "births": 42,
+      "deaths": 210,
+      "inflow": 159,
+      "marriages": 47,
+      "breakups": 2,
+      "capped": 0,
+      "lonely": 24.9,
+      "happy": 71.7,
+      "stress": 8.5,
+      "lonelyHigh": 2.6,
+      "friends": 6.41,
+      "actions": [
+        12491,
+        89595,
+        8636
+      ]
+    },
+    {
+      "year": 2077,
+      "alive": 9623,
+      "married": 1592,
+      "dating": 116,
+      "kids": 329,
+      "old": 2398,
+      "births": 56,
+      "deaths": 228,
+      "inflow": 197,
+      "marriages": 41,
+      "breakups": 7,
+      "capped": 0,
+      "lonely": 25.1,
+      "happy": 71.4,
+      "stress": 8.7,
+      "lonelyHigh": 2.7,
+      "friends": 6.39,
+      "actions": [
+        12559,
+        89175,
+        8683
+      ]
+    },
+    {
+      "year": 2078,
+      "alive": 9625,
+      "married": 1588,
+      "dating": 112,
+      "kids": 331,
+      "old": 2339,
+      "births": 60,
+      "deaths": 241,
+      "inflow": 183,
+      "marriages": 39,
+      "breakups": 5,
+      "capped": 0,
+      "lonely": 25.2,
+      "happy": 71.4,
+      "stress": 8.7,
+      "lonelyHigh": 2.8,
+      "friends": 6.37,
+      "actions": [
+        12491,
+        89251,
+        8786
+      ]
+    },
+    {
+      "year": 2079,
+      "alive": 9585,
+      "married": 1540,
+      "dating": 148,
+      "kids": 326,
+      "old": 2272,
+      "births": 37,
+      "deaths": 229,
+      "inflow": 152,
+      "marriages": 25,
+      "breakups": 3,
+      "capped": 0,
+      "lonely": 25.1,
+      "happy": 71.5,
+      "stress": 8.8,
+      "lonelyHigh": 2.5,
+      "friends": 6.4,
+      "actions": [
+        12557,
+        89329,
+        8602
+      ]
+    },
+    {
+      "year": 2080,
+      "alive": 9567,
+      "married": 1552,
+      "dating": 122,
+      "kids": 334,
+      "old": 2216,
+      "births": 51,
+      "deaths": 228,
+      "inflow": 159,
+      "marriages": 45,
+      "breakups": 3,
+      "capped": 0,
+      "lonely": 25.2,
+      "happy": 71.3,
+      "stress": 8.8,
+      "lonelyHigh": 2.6,
+      "friends": 6.38,
+      "actions": [
+        12595,
+        88611,
+        8849
+      ]
+    },
+    {
+      "year": 2081,
+      "alive": 9563,
+      "married": 1552,
+      "dating": 128,
+      "kids": 323,
+      "old": 2160,
+      "births": 40,
+      "deaths": 232,
+      "inflow": 188,
+      "marriages": 34,
+      "breakups": 6,
+      "capped": 0,
+      "lonely": 25.2,
+      "happy": 71.2,
+      "stress": 8.9,
+      "lonelyHigh": 2.6,
+      "friends": 6.38,
+      "actions": [
+        12713,
+        88317,
+        8746
+      ]
+    },
+    {
+      "year": 2082,
+      "alive": 9580,
+      "married": 1554,
+      "dating": 104,
+      "kids": 325,
+      "old": 2109,
+      "births": 48,
+      "deaths": 227,
+      "inflow": 196,
+      "marriages": 39,
+      "breakups": 4,
+      "capped": 0,
+      "lonely": 25.2,
+      "happy": 71.2,
+      "stress": 9,
+      "lonelyHigh": 2.8,
+      "friends": 6.36,
+      "actions": [
+        12652,
+        88439,
+        8805
+      ]
+    },
+    {
+      "year": 2083,
+      "alive": 9603,
+      "married": 1554,
+      "dating": 78,
+      "kids": 331,
+      "old": 2065,
+      "births": 47,
+      "deaths": 233,
+      "inflow": 209,
+      "marriages": 34,
+      "breakups": 5,
+      "capped": 0,
+      "lonely": 25.5,
+      "happy": 71,
+      "stress": 9.1,
+      "lonelyHigh": 2.9,
+      "friends": 6.35,
+      "actions": [
+        12644,
+        88498,
+        8827
+      ]
+    },
+    {
+      "year": 2084,
+      "alive": 9581,
+      "married": 1534,
+      "dating": 76,
+      "kids": 319,
+      "old": 2000,
+      "births": 45,
+      "deaths": 219,
+      "inflow": 152,
+      "marriages": 24,
+      "breakups": 10,
+      "capped": 0,
+      "lonely": 25.6,
+      "happy": 71,
+      "stress": 9,
+      "lonelyHigh": 2.6,
+      "friends": 6.38,
+      "actions": [
+        12970,
+        88363,
+        8974
+      ]
+    },
+    {
+      "year": 2085,
+      "alive": 9529,
+      "married": 1506,
+      "dating": 84,
+      "kids": 301,
+      "old": 1927,
+      "births": 42,
+      "deaths": 243,
+      "inflow": 149,
+      "marriages": 22,
+      "breakups": 2,
+      "capped": 0,
+      "lonely": 25.4,
+      "happy": 71.1,
+      "stress": 9.1,
+      "lonelyHigh": 2.7,
+      "friends": 6.41,
+      "actions": [
+        12747,
+        88372,
+        8987
+      ]
+    },
+    {
+      "year": 2086,
+      "alive": 9525,
+      "married": 1498,
+      "dating": 112,
+      "kids": 307,
+      "old": 1877,
+      "births": 43,
+      "deaths": 225,
+      "inflow": 178,
+      "marriages": 24,
+      "breakups": 8,
+      "capped": 0,
+      "lonely": 25.3,
+      "happy": 71,
+      "stress": 9.2,
+      "lonelyHigh": 2.4,
+      "friends": 6.4,
+      "actions": [
+        12713,
+        88060,
+        8999
+      ]
+    },
+    {
+      "year": 2087,
+      "alive": 9531,
+      "married": 1512,
+      "dating": 98,
+      "kids": 286,
+      "old": 1837,
+      "births": 30,
+      "deaths": 218,
+      "inflow": 194,
+      "marriages": 32,
+      "breakups": 5,
+      "capped": 0,
+      "lonely": 25.4,
+      "happy": 71.3,
+      "stress": 8.6,
+      "lonelyHigh": 2.9,
+      "friends": 6.38,
+      "actions": [
+        12940,
+        87737,
+        9048
+      ]
+    },
+    {
+      "year": 2088,
+      "alive": 9561,
+      "married": 1516,
+      "dating": 98,
+      "kids": 289,
+      "old": 1817,
+      "births": 46,
+      "deaths": 206,
+      "inflow": 190,
+      "marriages": 32,
+      "breakups": 3,
+      "capped": 0,
+      "lonely": 25.1,
+      "happy": 71.5,
+      "stress": 8.6,
+      "lonelyHigh": 2.4,
+      "friends": 6.4,
+      "actions": [
+        12763,
+        88104,
+        9147
+      ]
+    },
+    {
+      "year": 2089,
+      "alive": 9592,
+      "married": 1524,
+      "dating": 118,
+      "kids": 270,
+      "old": 1808,
+      "births": 28,
+      "deaths": 197,
+      "inflow": 200,
+      "marriages": 27,
+      "breakups": 3,
+      "capped": 0,
+      "lonely": 25.2,
+      "happy": 71.5,
+      "stress": 8.6,
+      "lonelyHigh": 2.6,
+      "friends": 6.42,
+      "actions": [
+        12959,
+        88074,
+        9340
+      ]
+    },
+    {
+      "year": 2090,
+      "alive": 9602,
+      "married": 1534,
+      "dating": 92,
+      "kids": 250,
+      "old": 1784,
+      "births": 27,
+      "deaths": 223,
+      "inflow": 206,
+      "marriages": 39,
+      "breakups": 3,
+      "capped": 0,
+      "lonely": 25.2,
+      "happy": 71.5,
+      "stress": 8.6,
+      "lonelyHigh": 2.5,
+      "friends": 6.43,
+      "actions": [
+        13029,
+        88668,
+        9250
+      ]
+    },
+    {
+      "year": 2091,
+      "alive": 9547,
+      "married": 1522,
+      "dating": 112,
+      "kids": 242,
+      "old": 1727,
+      "births": 34,
+      "deaths": 249,
+      "inflow": 160,
+      "marriages": 25,
+      "breakups": 1,
+      "capped": 0,
+      "lonely": 25.3,
+      "happy": 71.4,
+      "stress": 8.5,
+      "lonelyHigh": 2.9,
+      "friends": 6.46,
+      "actions": [
+        13078,
+        88595,
+        9471
+      ]
+    },
+    {
+      "year": 2092,
+      "alive": 9585,
+      "married": 1540,
+      "dating": 110,
+      "kids": 239,
+      "old": 1718,
+      "births": 38,
+      "deaths": 199,
+      "inflow": 199,
+      "marriages": 34,
+      "breakups": 4,
+      "capped": 0,
+      "lonely": 25.3,
+      "happy": 71.4,
+      "stress": 8.6,
+      "lonelyHigh": 2.5,
+      "friends": 6.44,
+      "actions": [
+        13068,
+        88312,
+        9421
+      ]
+    },
+    {
+      "year": 2093,
+      "alive": 9586,
+      "married": 1534,
+      "dating": 118,
+      "kids": 246,
+      "old": 1689,
+      "births": 48,
+      "deaths": 205,
+      "inflow": 158,
+      "marriages": 32,
+      "breakups": 1,
+      "capped": 0,
+      "lonely": 25.2,
+      "happy": 71.6,
+      "stress": 8.6,
+      "lonelyHigh": 2.6,
+      "friends": 6.46,
+      "actions": [
+        13161,
+        88687,
+        9390
+      ]
+    },
+    {
+      "year": 2094,
+      "alive": 9597,
+      "married": 1550,
+      "dating": 128,
+      "kids": 250,
+      "old": 1687,
+      "births": 38,
+      "deaths": 191,
+      "inflow": 164,
+      "marriages": 40,
+      "breakups": 2,
+      "capped": 0,
+      "lonely": 25,
+      "happy": 71.6,
+      "stress": 8.6,
+      "lonelyHigh": 2.7,
+      "friends": 6.47,
+      "actions": [
+        13076,
+        88636,
+        9537
+      ]
+    },
+    {
+      "year": 2095,
+      "alive": 9635,
+      "married": 1584,
+      "dating": 98,
+      "kids": 248,
+      "old": 1700,
+      "births": 43,
+      "deaths": 175,
+      "inflow": 170,
+      "marriages": 38,
+      "breakups": 7,
+      "capped": 0,
+      "lonely": 24.9,
+      "happy": 71.7,
+      "stress": 8.6,
+      "lonelyHigh": 2.8,
+      "friends": 6.48,
+      "actions": [
+        13224,
+        88959,
+        9233
+      ]
+    },
+    {
+      "year": 2096,
+      "alive": 9690,
+      "married": 1590,
+      "dating": 100,
+      "kids": 265,
+      "old": 1716,
+      "births": 43,
+      "deaths": 192,
+      "inflow": 204,
+      "marriages": 30,
+      "breakups": 1,
+      "capped": 0,
+      "lonely": 25,
+      "happy": 71.6,
+      "stress": 8.7,
+      "lonelyHigh": 2.4,
+      "friends": 6.46,
+      "actions": [
+        12971,
+        89142,
+        9582
+      ]
+    },
+    {
+      "year": 2097,
+      "alive": 9739,
+      "married": 1580,
+      "dating": 108,
+      "kids": 267,
+      "old": 1773,
+      "births": 31,
+      "deaths": 172,
+      "inflow": 190,
+      "marriages": 30,
+      "breakups": 2,
+      "capped": 0,
+      "lonely": 25,
+      "happy": 71.7,
+      "stress": 8.6,
+      "lonelyHigh": 2.6,
+      "friends": 6.46,
+      "actions": [
+        12876,
+        89769,
+        9612
+      ]
+    },
+    {
+      "year": 2098,
+      "alive": 9797,
+      "married": 1586,
+      "dating": 116,
+      "kids": 265,
+      "old": 1818,
+      "births": 36,
+      "deaths": 191,
+      "inflow": 213,
+      "marriages": 34,
+      "breakups": 3,
+      "capped": 0,
+      "lonely": 25.1,
+      "happy": 71.5,
+      "stress": 8.6,
+      "lonelyHigh": 2.9,
+      "friends": 6.45,
+      "actions": [
+        13092,
+        90104,
+        9615
+      ]
+    },
+    {
+      "year": 2099,
+      "alive": 9826,
+      "married": 1618,
+      "dating": 108,
+      "kids": 269,
+      "old": 1863,
+      "births": 42,
+      "deaths": 191,
+      "inflow": 178,
+      "marriages": 39,
+      "breakups": 2,
+      "capped": 0,
+      "lonely": 24.9,
+      "happy": 71.8,
+      "stress": 8.5,
+      "lonelyHigh": 2.4,
+      "friends": 6.48,
+      "actions": [
+        13202,
+        90596,
+        9711
+      ]
+    },
+    {
+      "year": 2100,
+      "alive": 9843,
+      "married": 1618,
+      "dating": 118,
+      "kids": 255,
+      "old": 1898,
+      "births": 32,
+      "deaths": 182,
+      "inflow": 167,
+      "marriages": 31,
+      "breakups": 1,
+      "capped": 0,
+      "lonely": 24.7,
+      "happy": 71.9,
+      "stress": 8.4,
+      "lonelyHigh": 2.4,
+      "friends": 6.49,
+      "actions": [
+        13189,
+        91141,
+        9664
+      ]
+    },
+    {
+      "year": 2101,
+      "alive": 9879,
+      "married": 1628,
+      "dating": 116,
+      "kids": 256,
+      "old": 1893,
+      "births": 40,
+      "deaths": 197,
+      "inflow": 193,
+      "marriages": 33,
+      "breakups": 6,
+      "capped": 0,
+      "lonely": 24.6,
+      "happy": 71.8,
+      "stress": 8.5,
+      "lonelyHigh": 2.4,
+      "friends": 6.49,
+      "actions": [
+        12946,
+        91500,
+        9734
+      ]
+    },
+    {
+      "year": 2102,
+      "alive": 9915,
+      "married": 1672,
+      "dating": 80,
+      "kids": 258,
+      "old": 1923,
+      "births": 43,
+      "deaths": 173,
+      "inflow": 166,
+      "marriages": 44,
+      "breakups": 5,
+      "capped": 0,
+      "lonely": 24.7,
+      "happy": 71.9,
+      "stress": 8.4,
+      "lonelyHigh": 2.5,
+      "friends": 6.49,
+      "actions": [
+        13254,
+        91961,
+        9495
+      ]
+    },
+    {
+      "year": 2103,
+      "alive": 9970,
+      "married": 1656,
+      "dating": 142,
+      "kids": 274,
+      "old": 1989,
+      "births": 60,
+      "deaths": 197,
+      "inflow": 192,
+      "marriages": 19,
+      "breakups": 5,
+      "capped": 0,
+      "lonely": 24.7,
+      "happy": 71.9,
+      "stress": 8.4,
+      "lonelyHigh": 2.4,
+      "friends": 6.46,
+      "actions": [
+        13188,
+        92141,
+        9682
+      ]
+    },
+    {
+      "year": 2104,
+      "alive": 9975,
+      "married": 1686,
+      "dating": 144,
+      "kids": 297,
+      "old": 2024,
+      "births": 49,
+      "deaths": 206,
+      "inflow": 162,
+      "marriages": 37,
+      "breakups": 4,
+      "capped": 0,
+      "lonely": 24.6,
+      "happy": 72,
+      "stress": 8.4,
+      "lonelyHigh": 2.2,
+      "friends": 6.47,
+      "actions": [
+        13128,
+        92536,
+        9683
+      ]
+    },
+    {
+      "year": 2105,
+      "alive": 10002,
+      "married": 1716,
+      "dating": 126,
+      "kids": 303,
+      "old": 2092,
+      "births": 44,
+      "deaths": 177,
+      "inflow": 160,
+      "marriages": 40,
+      "breakups": 4,
+      "capped": 0,
+      "lonely": 24.5,
+      "happy": 72,
+      "stress": 8.3,
+      "lonelyHigh": 2.2,
+      "friends": 6.47,
+      "actions": [
+        13103,
+        92801,
+        9527
+      ]
+    },
+    {
+      "year": 2106,
+      "alive": 10050,
+      "married": 1742,
+      "dating": 112,
+      "kids": 308,
+      "old": 2126,
+      "births": 49,
+      "deaths": 166,
+      "inflow": 165,
+      "marriages": 39,
+      "breakups": 4,
+      "capped": 0,
+      "lonely": 24.5,
+      "happy": 72,
+      "stress": 8.2,
+      "lonelyHigh": 2.3,
+      "friends": 6.45,
+      "actions": [
+        13297,
+        92796,
+        9670
+      ]
+    },
+    {
+      "year": 2107,
+      "alive": 10129,
+      "married": 1748,
+      "dating": 110,
+      "kids": 317,
+      "old": 2167,
+      "births": 41,
+      "deaths": 172,
+      "inflow": 210,
+      "marriages": 32,
+      "breakups": 2,
+      "capped": 0,
+      "lonely": 24.5,
+      "happy": 71.9,
+      "stress": 8.3,
+      "lonelyHigh": 2.3,
+      "friends": 6.45,
+      "actions": [
+        13049,
+        93457,
+        9689
+      ]
+    },
+    {
+      "year": 2108,
+      "alive": 10185,
+      "married": 1752,
+      "dating": 110,
+      "kids": 339,
+      "old": 2227,
+      "births": 60,
+      "deaths": 194,
+      "inflow": 190,
+      "marriages": 30,
+      "breakups": 8,
+      "capped": 0,
+      "lonely": 24.7,
+      "happy": 71.8,
+      "stress": 8.3,
+      "lonelyHigh": 2.4,
+      "friends": 6.43,
+      "actions": [
+        13250,
+        94004,
+        9606
+      ]
+    },
+    {
+      "year": 2109,
+      "alive": 10254,
+      "married": 1734,
+      "dating": 130,
+      "kids": 334,
+      "old": 2238,
+      "births": 35,
+      "deaths": 199,
+      "inflow": 233,
+      "marriages": 27,
+      "breakups": 5,
+      "capped": 0,
+      "lonely": 24.7,
+      "happy": 71.8,
+      "stress": 8.4,
+      "lonelyHigh": 2.3,
+      "friends": 6.41,
+      "actions": [
+        13245,
+        94383,
+        9652
+      ]
+    },
+    {
+      "year": 2110,
+      "alive": 10278,
+      "married": 1748,
+      "dating": 118,
+      "kids": 331,
+      "old": 2254,
+      "births": 58,
+      "deaths": 210,
+      "inflow": 176,
+      "marriages": 38,
+      "breakups": 6,
+      "capped": 0,
+      "lonely": 24.8,
+      "happy": 71.8,
+      "stress": 8.3,
+      "lonelyHigh": 2.4,
+      "friends": 6.42,
+      "actions": [
+        13383,
+        95013,
+        9717
+      ]
+    },
+    {
+      "year": 2111,
+      "alive": 10337,
+      "married": 1744,
+      "dating": 128,
+      "kids": 327,
+      "old": 2274,
+      "births": 47,
+      "deaths": 212,
+      "inflow": 224,
+      "marriages": 31,
+      "breakups": 1,
+      "capped": 0,
+      "lonely": 24.7,
+      "happy": 72.1,
+      "stress": 7.8,
+      "lonelyHigh": 2.6,
+      "friends": 6.42,
+      "actions": [
+        13204,
+        95523,
+        9717
+      ]
+    },
+    {
+      "year": 2112,
+      "alive": 10403,
+      "married": 1752,
+      "dating": 136,
+      "kids": 317,
+      "old": 2285,
+      "births": 34,
+      "deaths": 180,
+      "inflow": 212,
+      "marriages": 30,
+      "breakups": 4,
+      "capped": 0,
+      "lonely": 24.7,
+      "happy": 72.1,
+      "stress": 7.7,
+      "lonelyHigh": 2.6,
+      "friends": 6.43,
+      "actions": [
+        13305,
+        96133,
+        9904
+      ]
+    },
+    {
+      "year": 2113,
+      "alive": 10477,
+      "married": 1750,
+      "dating": 110,
+      "kids": 315,
+      "old": 2280,
+      "births": 46,
+      "deaths": 205,
+      "inflow": 233,
+      "marriages": 43,
+      "breakups": 7,
+      "capped": 0,
+      "lonely": 24.8,
+      "happy": 72.1,
+      "stress": 7.8,
+      "lonelyHigh": 2.5,
+      "friends": 6.42,
+      "actions": [
+        13412,
+        96830,
+        9960
+      ]
+    },
+    {
+      "year": 2114,
+      "alive": 10537,
+      "married": 1724,
+      "dating": 146,
+      "kids": 317,
+      "old": 2285,
+      "births": 45,
+      "deaths": 214,
+      "inflow": 229,
+      "marriages": 28,
+      "breakups": 4,
+      "capped": 0,
+      "lonely": 24.9,
+      "happy": 72,
+      "stress": 7.8,
+      "lonelyHigh": 2.6,
+      "friends": 6.43,
+      "actions": [
+        13632,
+        97222,
+        10120
+      ]
+    },
+    {
+      "year": 2115,
+      "alive": 10540,
+      "married": 1734,
+      "dating": 128,
+      "kids": 302,
+      "old": 2267,
+      "births": 45,
+      "deaths": 230,
+      "inflow": 188,
+      "marriages": 39,
+      "breakups": 6,
+      "capped": 0,
+      "lonely": 24.9,
+      "happy": 72.1,
+      "stress": 7.7,
+      "lonelyHigh": 2.7,
+      "friends": 6.44,
+      "actions": [
+        13720,
+        97766,
+        10095
+      ]
+    },
+    {
+      "year": 2116,
+      "alive": 10564,
+      "married": 1738,
+      "dating": 140,
+      "kids": 312,
+      "old": 2250,
+      "births": 44,
+      "deaths": 218,
+      "inflow": 198,
+      "marriages": 41,
+      "breakups": 6,
+      "capped": 0,
+      "lonely": 24.9,
+      "happy": 72.1,
+      "stress": 7.7,
+      "lonelyHigh": 2.5,
+      "friends": 6.44,
+      "actions": [
+        13733,
+        98018,
+        10167
+      ]
+    },
+    {
+      "year": 2117,
+      "alive": 10544,
+      "married": 1722,
+      "dating": 144,
+      "kids": 296,
+      "old": 2247,
+      "births": 44,
+      "deaths": 237,
+      "inflow": 173,
+      "marriages": 32,
+      "breakups": 11,
+      "capped": 0,
+      "lonely": 24.9,
+      "happy": 72.1,
+      "stress": 7.7,
+      "lonelyHigh": 2.6,
+      "friends": 6.46,
+      "actions": [
+        13774,
+        97975,
+        10243
+      ]
+    },
+    {
+      "year": 2118,
+      "alive": 10596,
+      "married": 1732,
+      "dating": 138,
+      "kids": 295,
+      "old": 2220,
+      "births": 47,
+      "deaths": 236,
+      "inflow": 241,
+      "marriages": 40,
+      "breakups": 5,
+      "capped": 0,
+      "lonely": 25,
+      "happy": 72,
+      "stress": 7.8,
+      "lonelyHigh": 2.5,
+      "friends": 6.42,
+      "actions": [
+        13825,
+        98068,
+        10111
+      ]
+    },
+    {
+      "year": 2119,
+      "alive": 10683,
+      "married": 1764,
+      "dating": 132,
+      "kids": 323,
+      "old": 2209,
+      "births": 62,
+      "deaths": 225,
+      "inflow": 250,
+      "marriages": 50,
+      "breakups": 4,
+      "capped": 0,
+      "lonely": 25.1,
+      "happy": 71.8,
+      "stress": 7.9,
+      "lonelyHigh": 2.6,
+      "friends": 6.4,
+      "actions": [
+        13979,
+        98453,
+        10210
+      ]
+    },
+    {
+      "year": 2120,
+      "alive": 10739,
+      "married": 1736,
+      "dating": 118,
+      "kids": 321,
+      "old": 2214,
+      "births": 44,
+      "deaths": 213,
+      "inflow": 225,
+      "marriages": 35,
+      "breakups": 1,
+      "capped": 0,
+      "lonely": 24.9,
+      "happy": 72.2,
+      "stress": 7.3,
+      "lonelyHigh": 2.6,
+      "friends": 6.42,
+      "actions": [
+        13990,
+        99127,
+        10326
+      ]
+    },
+    {
+      "year": 2121,
+      "alive": 10779,
+      "married": 1724,
+      "dating": 128,
+      "kids": 333,
+      "old": 2189,
+      "births": 55,
+      "deaths": 241,
+      "inflow": 226,
+      "marriages": 36,
+      "breakups": 7,
+      "capped": 0,
+      "lonely": 25.2,
+      "happy": 72.1,
+      "stress": 7.3,
+      "lonelyHigh": 2.7,
+      "friends": 6.42,
+      "actions": [
+        13726,
+        99484,
+        10633
+      ]
+    },
+    {
+      "year": 2122,
+      "alive": 10769,
+      "married": 1730,
+      "dating": 148,
+      "kids": 333,
+      "old": 2148,
+      "births": 42,
+      "deaths": 238,
+      "inflow": 186,
+      "marriages": 35,
+      "breakups": 6,
+      "capped": 0,
+      "lonely": 25,
+      "happy": 72.2,
+      "stress": 7.3,
+      "lonelyHigh": 2.5,
+      "friends": 6.44,
+      "actions": [
+        14029,
+        99562,
+        10715
+      ]
+    },
+    {
+      "year": 2123,
+      "alive": 10773,
+      "married": 1732,
+      "dating": 158,
+      "kids": 344,
+      "old": 2157,
+      "births": 57,
+      "deaths": 232,
+      "inflow": 179,
+      "marriages": 37,
+      "breakups": 5,
+      "capped": 0,
+      "lonely": 25.2,
+      "happy": 72.1,
+      "stress": 7.3,
+      "lonelyHigh": 2.7,
+      "friends": 6.44,
+      "actions": [
+        13720,
+        99869,
+        10697
+      ]
+    },
+    {
+      "year": 2124,
+      "alive": 10838,
+      "married": 1756,
+      "dating": 136,
+      "kids": 339,
+      "old": 2135,
+      "births": 38,
+      "deaths": 238,
+      "inflow": 265,
+      "marriages": 49,
+      "breakups": 8,
+      "capped": 0,
+      "lonely": 25.1,
+      "happy": 72,
+      "stress": 7.4,
+      "lonelyHigh": 2.3,
+      "friends": 6.4,
+      "actions": [
+        13917,
+        99403,
+        10674
+      ]
+    },
+    {
+      "year": 2125,
+      "alive": 10883,
+      "married": 1750,
+      "dating": 138,
+      "kids": 332,
+      "old": 2146,
+      "births": 41,
+      "deaths": 217,
+      "inflow": 221,
+      "marriages": 34,
+      "breakups": 7,
+      "capped": 0,
+      "lonely": 25.1,
+      "happy": 72.1,
+      "stress": 7.3,
+      "lonelyHigh": 2.5,
+      "friends": 6.39,
+      "actions": [
+        14066,
+        100131,
+        10893
+      ]
+    },
+    {
+      "year": 2126,
+      "alive": 10937,
+      "married": 1766,
+      "dating": 126,
+      "kids": 320,
+      "old": 2138,
+      "births": 51,
+      "deaths": 225,
+      "inflow": 228,
+      "marriages": 38,
+      "breakups": 13,
+      "capped": 0,
+      "lonely": 25.1,
+      "happy": 72,
+      "stress": 7.3,
+      "lonelyHigh": 2.5,
+      "friends": 6.41,
+      "actions": [
+        14246,
+        100305,
+        11134
+      ]
+    }
+  ],
+  "tech": [
+    {
+      "year": 2040,
+      "month": 8,
+      "text": "[개발] 소형 모터·자동 제어 기반 이웃 연결 — 최초 제안 #330 · 개발 대표 #937 송현우",
+      "kind": "tech"
+    },
+    {
+      "year": 2043,
+      "month": 1,
+      "text": "[개발] 소형 모터·위치 측정 기반 이웃 연결 — 최초 제안 #1 · 개발 대표 #11883 최선우",
+      "kind": "tech"
+    },
+    {
+      "year": 2047,
+      "month": 6,
+      "text": "[개발] 환경 센서·위치 측정 기반 업무 보조 — 최초 제안 #1119 · 개발 대표 #401 이건우",
+      "kind": "tech"
+    },
+    {
+      "year": 2058,
+      "month": 6,
+      "text": "[개발] 무선 통신·공유 지도 기반 건강 관리 — 최초 제안 #426 · 개발 대표 #10621 이지우",
+      "kind": "tech"
+    },
+    {
+      "year": 2071,
+      "month": 8,
+      "text": "[개발] 소형 모터·위치 측정·자동 제어 기반 건강 관리 — 최초 제안 #1959 · 개발 대표 #14389 임민서",
+      "kind": "tech"
+    },
+    {
+      "year": 2082,
+      "month": 5,
+      "text": "[개발] 환경 센서·소형 모터·위치 측정 기반 건강 관리 — 최초 제안 #127 · 개발 대표 #12841 이선우",
+      "kind": "tech"
+    },
+    {
+      "year": 2086,
+      "month": 9,
+      "text": "[개발] 소형 모터·위치 측정·자동 제어 기반 업무 보조 — 최초 제안 #1269 · 개발 대표 #16362 박도윤",
+      "kind": "tech"
+    },
+    {
+      "year": 2096,
+      "month": 2,
+      "text": "[개발] 환경 센서·소형 모터·위치 측정·자동 제어 기반 건강 관리 — 최초 제안 #11545 · 개발 대표 #15686 조이안",
+      "kind": "tech"
+    },
+    {
+      "year": 2110,
+      "month": 2,
+      "text": "[개발] 환경 센서·소형 모터·위치 측정 기반 업무 보조 — 최초 제안 #12919 · 개발 대표 #16449 임은우",
+      "kind": "tech"
+    },
+    {
+      "year": 2119,
+      "month": 6,
+      "text": "[개발] 환경 센서·소형 모터·위치 측정·자동 제어 기반 업무 보조 — 최초 제안 #11053 · 개발 대표 #22639 홍지우",
+      "kind": "tech"
+    }
+  ],
+  "projects": [
+    {
+      "key": "relief-0-8",
+      "effect": "relief",
+      "parts": [
+        0,
+        8
+      ],
+      "left": [
+        8
+      ],
+      "right": [
+        0
+      ],
+      "author": 1119,
+      "votes": 16,
+      "title": "환경 센서·위치 측정 기반 업무 보조",
+      "who": "주민 1119",
+      "proposed": 2026,
+      "cost": 11,
+      "progress": 11.013556584773905,
+      "gain": 1,
+      "done": true,
+      "completed": 257
+    },
+    {
+      "key": "contact-3-9",
+      "effect": "contact",
+      "parts": [
+        3,
+        9
+      ],
+      "left": [
+        9
+      ],
+      "right": [
+        3
+      ],
+      "author": 330,
+      "votes": 19,
+      "title": "소형 모터·자동 제어 기반 이웃 연결",
+      "who": "주민 330",
+      "proposed": 2027,
+      "cost": 11,
+      "progress": 11.017663342259047,
+      "gain": 0.035,
+      "done": true,
+      "completed": 175
+    },
+    {
+      "key": "contact-3-8",
+      "effect": "contact",
+      "parts": [
+        3,
+        8
+      ],
+      "left": [
+        8
+      ],
+      "right": [
+        3
+      ],
+      "author": 1,
+      "votes": 20,
+      "title": "소형 모터·위치 측정 기반 이웃 연결",
+      "who": "주민 1",
+      "proposed": 2028,
+      "cost": 11,
+      "progress": 11.007865676785105,
+      "gain": 0.035,
+      "done": true,
+      "completed": 204
+    },
+    {
+      "key": "life-1-2",
+      "effect": "life",
+      "parts": [
+        1,
+        2
+      ],
+      "left": [
+        1
+      ],
+      "right": [
+        2
+      ],
+      "author": 426,
+      "votes": 15,
+      "title": "무선 통신·공유 지도 기반 건강 관리",
+      "who": "주민 426",
+      "proposed": 2041,
+      "cost": 11,
+      "progress": 11.02479408153368,
+      "gain": 0.75,
+      "done": true,
+      "completed": 389
+    },
+    {
+      "key": "relief-3-8-9",
+      "effect": "relief",
+      "parts": [
+        3,
+        8,
+        9
+      ],
+      "left": [
+        9
+      ],
+      "right": [
+        3,
+        8
+      ],
+      "author": 1269,
+      "votes": 17,
+      "title": "소형 모터·위치 측정·자동 제어 기반 업무 보조",
+      "who": "주민 1269",
+      "proposed": 2044,
+      "cost": 14,
+      "progress": 14.028059960049083,
+      "gain": 1,
+      "done": true,
+      "completed": 728
+    },
+    {
+      "key": "life-3-8-9",
+      "effect": "life",
+      "parts": [
+        3,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        9
+      ],
+      "right": [
+        8
+      ],
+      "author": 1959,
+      "votes": 15,
+      "title": "소형 모터·위치 측정·자동 제어 기반 건강 관리",
+      "who": "주민 1959",
+      "proposed": 2048,
+      "cost": 14,
+      "progress": 14.022284933587121,
+      "gain": 0.75,
+      "done": true,
+      "completed": 547
+    },
+    {
+      "key": "life-0-3-8",
+      "effect": "life",
+      "parts": [
+        0,
+        3,
+        8
+      ],
+      "left": [
+        0
+      ],
+      "right": [
+        3,
+        8
+      ],
+      "author": 127,
+      "votes": 12,
+      "title": "환경 센서·소형 모터·위치 측정 기반 건강 관리",
+      "who": "주민 127",
+      "proposed": 2059,
+      "cost": 14,
+      "progress": 14.006794029792431,
+      "gain": 0.75,
+      "done": true,
+      "completed": 676
+    },
+    {
+      "key": "life-0-3-8-9",
+      "effect": "life",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        0,
+        8
+      ],
+      "right": [
+        3,
+        8,
+        9
+      ],
+      "author": 11545,
+      "votes": 12,
+      "title": "환경 센서·소형 모터·위치 측정·자동 제어 기반 건강 관리",
+      "who": "주민 11545",
+      "proposed": 2072,
+      "cost": 17,
+      "progress": 17.04747368975295,
+      "gain": 0.75,
+      "done": true,
+      "completed": 841
+    },
+    {
+      "key": "relief-0-3-8",
+      "effect": "relief",
+      "parts": [
+        0,
+        3,
+        8
+      ],
+      "left": [
+        0,
+        8
+      ],
+      "right": [
+        3
+      ],
+      "author": 12919,
+      "votes": 9,
+      "title": "환경 센서·소형 모터·위치 측정 기반 업무 보조",
+      "who": "주민 12919",
+      "proposed": 2083,
+      "cost": 14,
+      "progress": 14.01453344373805,
+      "gain": 1,
+      "done": true,
+      "completed": 1009
+    },
+    {
+      "key": "relief-0-3-8-9",
+      "effect": "relief",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        0,
+        8
+      ],
+      "right": [
+        3,
+        9
+      ],
+      "author": 11053,
+      "votes": 15,
+      "title": "환경 센서·소형 모터·위치 측정·자동 제어 기반 업무 보조",
+      "who": "주민 11053",
+      "proposed": 2087,
+      "cost": 17,
+      "progress": 17.02184108304276,
+      "gain": 1,
+      "done": true,
+      "completed": 1121
+    },
+    {
+      "key": "relief-3-7-8-9",
+      "effect": "relief",
+      "parts": [
+        3,
+        7,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        8,
+        9
+      ],
+      "right": [
+        7
+      ],
+      "author": 14886,
+      "votes": 8,
+      "title": "소형 모터·건강 기록·위치 측정·자동 제어 기반 업무 보조",
+      "who": "주민 14886",
+      "proposed": 2097,
+      "cost": 17,
+      "progress": 14.914030533064048,
+      "gain": 1
+    },
+    {
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        0,
+        3,
+        8
+      ],
+      "right": [
+        3,
+        8,
+        9
+      ],
+      "author": 20616,
+      "votes": 21,
+      "title": "환경 센서·소형 모터·위치 측정·자동 제어 기반 이웃 연결",
+      "who": "주민 20616",
+      "proposed": 2111,
+      "cost": 17,
+      "progress": 11.976755492878912,
+      "gain": 0.035
+    },
+    {
+      "key": "life-0-1-3-8",
+      "effect": "life",
+      "parts": [
+        0,
+        1,
+        3,
+        8
+      ],
+      "left": [
+        1
+      ],
+      "right": [
+        0,
+        3,
+        8
+      ],
+      "author": 21457,
+      "votes": 10,
+      "title": "환경 센서·무선 통신·소형 모터·위치 측정 기반 건강 관리",
+      "who": "주민 21457",
+      "proposed": 2120,
+      "cost": 17,
+      "progress": 4.662736196951761,
+      "gain": 0.75
+    }
+  ],
+  "effects": {
+    "relief": 4,
+    "contact": 0.07,
+    "life": 3
+  },
+  "base": [
+    "환경 센서",
+    "무선 통신",
+    "공유 지도",
+    "소형 모터",
+    "배터리",
+    "음성 인식",
+    "전자 일정표",
+    "건강 기록",
+    "위치 측정",
+    "자동 제어"
+  ],
+  "proposals": [
+    {
+      "year": 2026,
+      "key": "relief-0-8",
+      "effect": "relief",
+      "parts": [
+        0,
+        8
+      ],
+      "left": [
+        8
+      ],
+      "right": [
+        0
+      ],
+      "author": 1119,
+      "votes": 16
+    },
+    {
+      "year": 2027,
+      "key": "contact-3-9",
+      "effect": "contact",
+      "parts": [
+        3,
+        9
+      ],
+      "left": [
+        9
+      ],
+      "right": [
+        3
+      ],
+      "author": 330,
+      "votes": 19
+    },
+    {
+      "year": 2028,
+      "key": "contact-3-8",
+      "effect": "contact",
+      "parts": [
+        3,
+        8
+      ],
+      "left": [
+        8
+      ],
+      "right": [
+        3
+      ],
+      "author": 1,
+      "votes": 20
+    },
+    {
+      "year": 2029,
+      "key": "life-4-6",
+      "effect": "life",
+      "parts": [
+        4,
+        6
+      ],
+      "left": [
+        4
+      ],
+      "right": [
+        6
+      ],
+      "author": 566,
+      "votes": 17
+    },
+    {
+      "year": 2030,
+      "key": "life-5-6",
+      "effect": "life",
+      "parts": [
+        5,
+        6
+      ],
+      "left": [
+        6
+      ],
+      "right": [
+        5
+      ],
+      "author": 239,
+      "votes": 19
+    },
+    {
+      "year": 2031,
+      "key": "life-0-4",
+      "effect": "life",
+      "parts": [
+        0,
+        4
+      ],
+      "left": [
+        0
+      ],
+      "right": [
+        4
+      ],
+      "author": 147,
+      "votes": 21
+    },
+    {
+      "year": 2032,
+      "key": "life-5-6",
+      "effect": "life",
+      "parts": [
+        5,
+        6
+      ],
+      "left": [
+        6
+      ],
+      "right": [
+        5
+      ],
+      "author": 845,
+      "votes": 21
+    },
+    {
+      "year": 2033,
+      "key": "life-0-1",
+      "effect": "life",
+      "parts": [
+        0,
+        1
+      ],
+      "left": [
+        1
+      ],
+      "right": [
+        0
+      ],
+      "author": 810,
+      "votes": 18
+    },
+    {
+      "year": 2034,
+      "key": "life-0-8",
+      "effect": "life",
+      "parts": [
+        0,
+        8
+      ],
+      "left": [
+        8
+      ],
+      "right": [
+        0
+      ],
+      "author": 498,
+      "votes": 20
+    },
+    {
+      "year": 2035,
+      "key": "life-1-6",
+      "effect": "life",
+      "parts": [
+        1,
+        6
+      ],
+      "left": [
+        6
+      ],
+      "right": [
+        1
+      ],
+      "author": 116,
+      "votes": 17
+    },
+    {
+      "year": 2036,
+      "key": "life-5-9",
+      "effect": "life",
+      "parts": [
+        5,
+        9
+      ],
+      "left": [
+        5
+      ],
+      "right": [
+        9
+      ],
+      "author": 1790,
+      "votes": 18
+    },
+    {
+      "year": 2037,
+      "key": "life-0-9",
+      "effect": "life",
+      "parts": [
+        0,
+        9
+      ],
+      "left": [
+        0
+      ],
+      "right": [
+        9
+      ],
+      "author": 144,
+      "votes": 17
+    },
+    {
+      "year": 2038,
+      "key": "life-1-3",
+      "effect": "life",
+      "parts": [
+        1,
+        3
+      ],
+      "left": [
+        3
+      ],
+      "right": [
+        1
+      ],
+      "author": 755,
+      "votes": 15
+    },
+    {
+      "year": 2039,
+      "key": "life-0-1",
+      "effect": "life",
+      "parts": [
+        0,
+        1
+      ],
+      "left": [
+        1
+      ],
+      "right": [
+        0
+      ],
+      "author": 622,
+      "votes": 16
+    },
+    {
+      "year": 2040,
+      "key": "life-2-3",
+      "effect": "life",
+      "parts": [
+        2,
+        3
+      ],
+      "left": [
+        2
+      ],
+      "right": [
+        3
+      ],
+      "author": 138,
+      "votes": 19
+    },
+    {
+      "year": 2041,
+      "key": "life-1-2",
+      "effect": "life",
+      "parts": [
+        1,
+        2
+      ],
+      "left": [
+        1
+      ],
+      "right": [
+        2
+      ],
+      "author": 426,
+      "votes": 15
+    },
+    {
+      "year": 2042,
+      "key": "life-4-6",
+      "effect": "life",
+      "parts": [
+        4,
+        6
+      ],
+      "left": [
+        6
+      ],
+      "right": [
+        4
+      ],
+      "author": 964,
+      "votes": 13
+    },
+    {
+      "year": 2043,
+      "key": "life-0-3",
+      "effect": "life",
+      "parts": [
+        0,
+        3
+      ],
+      "left": [
+        3
+      ],
+      "right": [
+        0
+      ],
+      "author": 276,
+      "votes": 15
+    },
+    {
+      "year": 2044,
+      "key": "relief-3-8-9",
+      "effect": "relief",
+      "parts": [
+        3,
+        8,
+        9
+      ],
+      "left": [
+        9
+      ],
+      "right": [
+        3,
+        8
+      ],
+      "author": 1269,
+      "votes": 17
+    },
+    {
+      "year": 2045,
+      "key": "life-2-3",
+      "effect": "life",
+      "parts": [
+        2,
+        3
+      ],
+      "left": [
+        2
+      ],
+      "right": [
+        3
+      ],
+      "author": 495,
+      "votes": 13
+    },
+    {
+      "year": 2046,
+      "key": "life-3-8-9",
+      "effect": "life",
+      "parts": [
+        3,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        9
+      ],
+      "right": [
+        3,
+        8
+      ],
+      "author": 270,
+      "votes": 18
+    },
+    {
+      "year": 2047,
+      "key": "life-3-8-9",
+      "effect": "life",
+      "parts": [
+        3,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        8
+      ],
+      "right": [
+        9
+      ],
+      "author": 60,
+      "votes": 13
+    },
+    {
+      "year": 2048,
+      "key": "life-3-8-9",
+      "effect": "life",
+      "parts": [
+        3,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        9
+      ],
+      "right": [
+        8
+      ],
+      "author": 1959,
+      "votes": 15
+    },
+    {
+      "year": 2049,
+      "key": "life-0-3-8",
+      "effect": "life",
+      "parts": [
+        0,
+        3,
+        8
+      ],
+      "left": [
+        0,
+        8
+      ],
+      "right": [
+        3
+      ],
+      "author": 953,
+      "votes": 10
+    },
+    {
+      "year": 2050,
+      "key": "relief-0-3-8",
+      "effect": "relief",
+      "parts": [
+        0,
+        3,
+        8
+      ],
+      "left": [
+        0,
+        8
+      ],
+      "right": [
+        3,
+        8
+      ],
+      "author": 767,
+      "votes": 16
+    },
+    {
+      "year": 2051,
+      "key": "life-1-4",
+      "effect": "life",
+      "parts": [
+        1,
+        4
+      ],
+      "left": [
+        4
+      ],
+      "right": [
+        1
+      ],
+      "author": 6,
+      "votes": 13
+    },
+    {
+      "year": 2052,
+      "key": "life-0-3-8",
+      "effect": "life",
+      "parts": [
+        0,
+        3,
+        8
+      ],
+      "left": [
+        3,
+        8
+      ],
+      "right": [
+        0
+      ],
+      "author": 3516,
+      "votes": 13
+    },
+    {
+      "year": 2053,
+      "key": "life-0-3-8",
+      "effect": "life",
+      "parts": [
+        0,
+        3,
+        8
+      ],
+      "left": [
+        0
+      ],
+      "right": [
+        3,
+        8
+      ],
+      "author": 730,
+      "votes": 11
+    },
+    {
+      "year": 2054,
+      "key": "life-0-3-8",
+      "effect": "life",
+      "parts": [
+        0,
+        3,
+        8
+      ],
+      "left": [
+        3,
+        8
+      ],
+      "right": [
+        0,
+        8
+      ],
+      "author": 1748,
+      "votes": 19
+    },
+    {
+      "year": 2055,
+      "key": "relief-0-3-8",
+      "effect": "relief",
+      "parts": [
+        0,
+        3,
+        8
+      ],
+      "left": [
+        0,
+        8
+      ],
+      "right": [
+        3,
+        8
+      ],
+      "author": 10882,
+      "votes": 11
+    },
+    {
+      "year": 2056,
+      "key": "life-0-3-8",
+      "effect": "life",
+      "parts": [
+        0,
+        3,
+        8
+      ],
+      "left": [
+        3
+      ],
+      "right": [
+        0,
+        8
+      ],
+      "author": 230,
+      "votes": 14
+    },
+    {
+      "year": 2057,
+      "key": "relief-0-3-8",
+      "effect": "relief",
+      "parts": [
+        0,
+        3,
+        8
+      ],
+      "left": [
+        0,
+        8
+      ],
+      "right": [
+        3,
+        8
+      ],
+      "author": 1335,
+      "votes": 14
+    },
+    {
+      "year": 2058,
+      "key": "life-0-3-8",
+      "effect": "life",
+      "parts": [
+        0,
+        3,
+        8
+      ],
+      "left": [
+        0,
+        8
+      ],
+      "right": [
+        3
+      ],
+      "author": 2974,
+      "votes": 12
+    },
+    {
+      "year": 2059,
+      "key": "life-0-3-8",
+      "effect": "life",
+      "parts": [
+        0,
+        3,
+        8
+      ],
+      "left": [
+        0
+      ],
+      "right": [
+        3,
+        8
+      ],
+      "author": 127,
+      "votes": 12
+    },
+    {
+      "year": 2060,
+      "key": "relief-0-3-8",
+      "effect": "relief",
+      "parts": [
+        0,
+        3,
+        8
+      ],
+      "left": [
+        3,
+        8
+      ],
+      "right": [
+        0
+      ],
+      "author": 1939,
+      "votes": 11
+    },
+    {
+      "year": 2061,
+      "key": "life-6-9",
+      "effect": "life",
+      "parts": [
+        6,
+        9
+      ],
+      "left": [
+        6
+      ],
+      "right": [
+        9
+      ],
+      "author": 4574,
+      "votes": 8
+    },
+    {
+      "year": 2062,
+      "key": "relief-0-3-8",
+      "effect": "relief",
+      "parts": [
+        0,
+        3,
+        8
+      ],
+      "left": [
+        0
+      ],
+      "right": [
+        3,
+        8
+      ],
+      "author": 5321,
+      "votes": 9
+    },
+    {
+      "year": 2063,
+      "key": "life-2-6",
+      "effect": "life",
+      "parts": [
+        2,
+        6
+      ],
+      "left": [
+        6
+      ],
+      "right": [
+        2
+      ],
+      "author": 758,
+      "votes": 8
+    },
+    {
+      "year": 2064,
+      "key": "contact-0-3-8",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8
+      ],
+      "left": [
+        3,
+        8
+      ],
+      "right": [
+        0
+      ],
+      "author": 10617,
+      "votes": 11
+    },
+    {
+      "year": 2065,
+      "key": "life-3-7-8",
+      "effect": "life",
+      "parts": [
+        3,
+        7,
+        8
+      ],
+      "left": [
+        3,
+        8
+      ],
+      "right": [
+        7
+      ],
+      "author": 10774,
+      "votes": 9
+    },
+    {
+      "year": 2066,
+      "key": "contact-3-8-9",
+      "effect": "contact",
+      "parts": [
+        3,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        8
+      ],
+      "right": [
+        3,
+        9
+      ],
+      "author": 5741,
+      "votes": 10
+    },
+    {
+      "year": 2067,
+      "key": "life-2-3-9",
+      "effect": "life",
+      "parts": [
+        2,
+        3,
+        9
+      ],
+      "left": [
+        3,
+        9
+      ],
+      "right": [
+        2
+      ],
+      "author": 4158,
+      "votes": 9
+    },
+    {
+      "year": 2068,
+      "key": "life-0-1",
+      "effect": "life",
+      "parts": [
+        0,
+        1
+      ],
+      "left": [
+        1
+      ],
+      "right": [
+        0
+      ],
+      "author": 2723,
+      "votes": 8
+    },
+    {
+      "year": 2069,
+      "key": "contact-0-3-8",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8
+      ],
+      "left": [
+        0,
+        8
+      ],
+      "right": [
+        3,
+        8
+      ],
+      "author": 11349,
+      "votes": 7
+    },
+    {
+      "year": 2070,
+      "key": "contact-0-3-8",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8
+      ],
+      "left": [
+        3
+      ],
+      "right": [
+        0,
+        8
+      ],
+      "author": 1624,
+      "votes": 10
+    },
+    {
+      "year": 2071,
+      "key": "life-3-5",
+      "effect": "life",
+      "parts": [
+        3,
+        5
+      ],
+      "left": [
+        3
+      ],
+      "right": [
+        5
+      ],
+      "author": 10823,
+      "votes": 8
+    },
+    {
+      "year": 2072,
+      "key": "life-0-3-8-9",
+      "effect": "life",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        0,
+        8
+      ],
+      "right": [
+        3,
+        8,
+        9
+      ],
+      "author": 11545,
+      "votes": 12
+    },
+    {
+      "year": 2073,
+      "key": "life-1-2-3-9",
+      "effect": "life",
+      "parts": [
+        1,
+        2,
+        3,
+        9
+      ],
+      "left": [
+        3,
+        9
+      ],
+      "right": [
+        1,
+        2
+      ],
+      "author": 14302,
+      "votes": 8
+    },
+    {
+      "year": 2074,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        0
+      ],
+      "right": [
+        3,
+        8,
+        9
+      ],
+      "author": 11921,
+      "votes": 10
+    },
+    {
+      "year": 2075,
+      "key": "relief-0-3-8-9",
+      "effect": "relief",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        9
+      ],
+      "right": [
+        0,
+        8
+      ],
+      "author": 15369,
+      "votes": 8
+    },
+    {
+      "year": 2076,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        0,
+        8
+      ],
+      "right": [
+        3,
+        9
+      ],
+      "author": 11060,
+      "votes": 8
+    },
+    {
+      "year": 2077,
+      "key": "contact-0-3-8",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8
+      ],
+      "left": [
+        0
+      ],
+      "right": [
+        3,
+        8
+      ],
+      "author": 13894,
+      "votes": 10
+    },
+    {
+      "year": 2078,
+      "key": "life-5-7",
+      "effect": "life",
+      "parts": [
+        5,
+        7
+      ],
+      "left": [
+        7
+      ],
+      "right": [
+        5
+      ],
+      "author": 11730,
+      "votes": 7
+    },
+    {
+      "year": 2079,
+      "key": "relief-0-3-8",
+      "effect": "relief",
+      "parts": [
+        0,
+        3,
+        8
+      ],
+      "left": [
+        3,
+        8
+      ],
+      "right": [
+        0,
+        8
+      ],
+      "author": 10677,
+      "votes": 10
+    },
+    {
+      "year": 2080,
+      "key": "life-3-4-8",
+      "effect": "life",
+      "parts": [
+        3,
+        4,
+        8
+      ],
+      "left": [
+        3,
+        8
+      ],
+      "right": [
+        4
+      ],
+      "author": 10912,
+      "votes": 7
+    },
+    {
+      "year": 2081,
+      "key": "life-1-2-5",
+      "effect": "life",
+      "parts": [
+        1,
+        2,
+        5
+      ],
+      "left": [
+        1,
+        2
+      ],
+      "right": [
+        5
+      ],
+      "author": 12184,
+      "votes": 9
+    },
+    {
+      "year": 2082,
+      "key": "relief-7-9",
+      "effect": "relief",
+      "parts": [
+        7,
+        9
+      ],
+      "left": [
+        9
+      ],
+      "right": [
+        7
+      ],
+      "author": 10855,
+      "votes": 7
+    },
+    {
+      "year": 2083,
+      "key": "relief-0-3-8",
+      "effect": "relief",
+      "parts": [
+        0,
+        3,
+        8
+      ],
+      "left": [
+        0,
+        8
+      ],
+      "right": [
+        3
+      ],
+      "author": 12919,
+      "votes": 9
+    },
+    {
+      "year": 2084,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        0,
+        8
+      ],
+      "right": [
+        3,
+        9
+      ],
+      "author": 15809,
+      "votes": 11
+    },
+    {
+      "year": 2085,
+      "key": "relief-0-3-8-9",
+      "effect": "relief",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        0,
+        3,
+        8
+      ],
+      "right": [
+        9
+      ],
+      "author": 16777,
+      "votes": 12
+    },
+    {
+      "year": 2086,
+      "key": "relief-0-3-8-9",
+      "effect": "relief",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        0,
+        3,
+        8
+      ],
+      "right": [
+        3,
+        9
+      ],
+      "author": 11730,
+      "votes": 16
+    },
+    {
+      "year": 2087,
+      "key": "relief-0-3-8-9",
+      "effect": "relief",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        0,
+        8
+      ],
+      "right": [
+        3,
+        9
+      ],
+      "author": 11053,
+      "votes": 15
+    },
+    {
+      "year": 2088,
+      "key": "life-2-3-8-9",
+      "effect": "life",
+      "parts": [
+        2,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        8,
+        9
+      ],
+      "right": [
+        2
+      ],
+      "author": 13895,
+      "votes": 9
+    },
+    {
+      "year": 2089,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        9
+      ],
+      "right": [
+        0,
+        3,
+        8
+      ],
+      "author": 16531,
+      "votes": 11
+    },
+    {
+      "year": 2090,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        8,
+        9
+      ],
+      "right": [
+        0,
+        8
+      ],
+      "author": 11948,
+      "votes": 14
+    },
+    {
+      "year": 2091,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        8,
+        9
+      ],
+      "right": [
+        0,
+        3,
+        8
+      ],
+      "author": 16822,
+      "votes": 15
+    },
+    {
+      "year": 2092,
+      "key": "life-0-3",
+      "effect": "life",
+      "parts": [
+        0,
+        3
+      ],
+      "left": [
+        0
+      ],
+      "right": [
+        3
+      ],
+      "author": 11064,
+      "votes": 10
+    },
+    {
+      "year": 2093,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        0,
+        3,
+        8
+      ],
+      "right": [
+        3,
+        9
+      ],
+      "author": 17308,
+      "votes": 10
+    },
+    {
+      "year": 2094,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        0,
+        3,
+        8
+      ],
+      "right": [
+        3,
+        8,
+        9
+      ],
+      "author": 10855,
+      "votes": 10
+    },
+    {
+      "year": 2095,
+      "key": "life-3-4-8-9",
+      "effect": "life",
+      "parts": [
+        3,
+        4,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        8,
+        9
+      ],
+      "right": [
+        4
+      ],
+      "author": 12172,
+      "votes": 9
+    },
+    {
+      "year": 2096,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        0,
+        8
+      ],
+      "right": [
+        3,
+        8,
+        9
+      ],
+      "author": 16306,
+      "votes": 17
+    },
+    {
+      "year": 2097,
+      "key": "relief-3-7-8-9",
+      "effect": "relief",
+      "parts": [
+        3,
+        7,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        8,
+        9
+      ],
+      "right": [
+        7
+      ],
+      "author": 14886,
+      "votes": 8
+    },
+    {
+      "year": 2098,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        8,
+        9
+      ],
+      "right": [
+        0,
+        8
+      ],
+      "author": 17389,
+      "votes": 10
+    },
+    {
+      "year": 2099,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        0,
+        8
+      ],
+      "right": [
+        3,
+        8,
+        9
+      ],
+      "author": 13889,
+      "votes": 17
+    },
+    {
+      "year": 2100,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        8,
+        9
+      ],
+      "right": [
+        0,
+        3,
+        8
+      ],
+      "author": 14084,
+      "votes": 17
+    },
+    {
+      "year": 2101,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        0,
+        3,
+        8
+      ],
+      "right": [
+        3,
+        9
+      ],
+      "author": 12351,
+      "votes": 17
+    },
+    {
+      "year": 2102,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        0,
+        3,
+        8
+      ],
+      "right": [
+        3,
+        8,
+        9
+      ],
+      "author": 12613,
+      "votes": 13
+    },
+    {
+      "year": 2103,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        0,
+        3,
+        8
+      ],
+      "right": [
+        3,
+        9
+      ],
+      "author": 13652,
+      "votes": 11
+    },
+    {
+      "year": 2104,
+      "key": "life-3-5-8-9",
+      "effect": "life",
+      "parts": [
+        3,
+        5,
+        8,
+        9
+      ],
+      "left": [
+        5
+      ],
+      "right": [
+        3,
+        8,
+        9
+      ],
+      "author": 13013,
+      "votes": 8
+    },
+    {
+      "year": 2105,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        0
+      ],
+      "right": [
+        3,
+        8,
+        9
+      ],
+      "author": 18246,
+      "votes": 17
+    },
+    {
+      "year": 2106,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        8,
+        9
+      ],
+      "right": [
+        0,
+        8
+      ],
+      "author": 16015,
+      "votes": 12
+    },
+    {
+      "year": 2107,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        0,
+        3,
+        8
+      ],
+      "right": [
+        9
+      ],
+      "author": 18846,
+      "votes": 10
+    },
+    {
+      "year": 2108,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        9
+      ],
+      "right": [
+        0,
+        3,
+        8
+      ],
+      "author": 19507,
+      "votes": 16
+    },
+    {
+      "year": 2109,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        9
+      ],
+      "right": [
+        0,
+        3,
+        8
+      ],
+      "author": 19166,
+      "votes": 14
+    },
+    {
+      "year": 2110,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        8,
+        9
+      ],
+      "right": [
+        0,
+        3,
+        8
+      ],
+      "author": 20945,
+      "votes": 12
+    },
+    {
+      "year": 2111,
+      "key": "contact-0-3-8-9",
+      "effect": "contact",
+      "parts": [
+        0,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        0,
+        3,
+        8
+      ],
+      "right": [
+        3,
+        8,
+        9
+      ],
+      "author": 20616,
+      "votes": 21
+    },
+    {
+      "year": 2112,
+      "key": "life-0-7-8",
+      "effect": "life",
+      "parts": [
+        0,
+        7,
+        8
+      ],
+      "left": [
+        0,
+        8
+      ],
+      "right": [
+        7
+      ],
+      "author": 20759,
+      "votes": 9
+    },
+    {
+      "year": 2113,
+      "key": "life-0-1-2-8",
+      "effect": "life",
+      "parts": [
+        0,
+        1,
+        2,
+        8
+      ],
+      "left": [
+        1,
+        2
+      ],
+      "right": [
+        0,
+        8
+      ],
+      "author": 14889,
+      "votes": 9
+    },
+    {
+      "year": 2114,
+      "key": "life-3-7-8-9",
+      "effect": "life",
+      "parts": [
+        3,
+        7,
+        8,
+        9
+      ],
+      "left": [
+        7
+      ],
+      "right": [
+        3,
+        8,
+        9
+      ],
+      "author": 20627,
+      "votes": 11
+    },
+    {
+      "year": 2115,
+      "key": "relief-2-3-8-9",
+      "effect": "relief",
+      "parts": [
+        2,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        8,
+        9
+      ],
+      "right": [
+        2
+      ],
+      "author": 21624,
+      "votes": 9
+    },
+    {
+      "year": 2116,
+      "key": "life-0-3-5-8",
+      "effect": "life",
+      "parts": [
+        0,
+        3,
+        5,
+        8
+      ],
+      "left": [
+        5
+      ],
+      "right": [
+        0,
+        3,
+        8
+      ],
+      "author": 20833,
+      "votes": 9
+    },
+    {
+      "year": 2117,
+      "key": "life-2-3-8-9",
+      "effect": "life",
+      "parts": [
+        2,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        8,
+        9
+      ],
+      "right": [
+        2
+      ],
+      "author": 21209,
+      "votes": 9
+    },
+    {
+      "year": 2118,
+      "key": "life-0-1-3-8",
+      "effect": "life",
+      "parts": [
+        0,
+        1,
+        3,
+        8
+      ],
+      "left": [
+        1
+      ],
+      "right": [
+        0,
+        3,
+        8
+      ],
+      "author": 16861,
+      "votes": 7
+    },
+    {
+      "year": 2119,
+      "key": "life-2-3-8-9",
+      "effect": "life",
+      "parts": [
+        2,
+        3,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        8,
+        9
+      ],
+      "right": [
+        2
+      ],
+      "author": 20675,
+      "votes": 9
+    },
+    {
+      "year": 2120,
+      "key": "life-0-1-3-8",
+      "effect": "life",
+      "parts": [
+        0,
+        1,
+        3,
+        8
+      ],
+      "left": [
+        1
+      ],
+      "right": [
+        0,
+        3,
+        8
+      ],
+      "author": 21457,
+      "votes": 10
+    },
+    {
+      "year": 2121,
+      "key": "life-3-7-8-9",
+      "effect": "life",
+      "parts": [
+        3,
+        7,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        8,
+        9
+      ],
+      "right": [
+        7
+      ],
+      "author": 23916,
+      "votes": 9
+    },
+    {
+      "year": 2122,
+      "key": "life-0-3-4-8",
+      "effect": "life",
+      "parts": [
+        0,
+        3,
+        4,
+        8
+      ],
+      "left": [
+        4
+      ],
+      "right": [
+        0,
+        3,
+        8
+      ],
+      "author": 18464,
+      "votes": 7
+    },
+    {
+      "year": 2123,
+      "key": "life-3-6-8-9",
+      "effect": "life",
+      "parts": [
+        3,
+        6,
+        8,
+        9
+      ],
+      "left": [
+        3,
+        8,
+        9
+      ],
+      "right": [
+        6
+      ],
+      "author": 23405,
+      "votes": 11
+    },
+    {
+      "year": 2124,
+      "key": "life-0-3-7-8",
+      "effect": "life",
+      "parts": [
+        0,
+        3,
+        7,
+        8
+      ],
+      "left": [
+        0,
+        3,
+        8
+      ],
+      "right": [
+        7
+      ],
+      "author": 18886,
+      "votes": 10
+    },
+    {
+      "year": 2125,
+      "key": "relief-3-6-8-9",
+      "effect": "relief",
+      "parts": [
+        3,
+        6,
+        8,
+        9
+      ],
+      "left": [
+        6
+      ],
+      "right": [
+        3,
+        8,
+        9
+      ],
+      "author": 23094,
+      "votes": 8
+    }
+  ]
+}
