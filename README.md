@@ -1,5 +1,7 @@
 <div align="center">
 
+**한국어** &nbsp; / &nbsp; [English](README.en.md)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.jpg">
   <img alt="SEOUL SIM: 1만 명을 서울에 살게 하고 100년을 돌렸습니다. 창마다 불이 켜진 서울 미니어처 그림" src="docs/banner-light.jpg" width="100%">
